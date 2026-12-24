@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0e0d">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="The personal portfolio of Iftekhar Chowdhury Araf — a student and economics enthusiast from Bangladesh. Learning with curiosity, growing with purpose.">
+  <title>Iftekhar Chowdhury Araf — Personal Portfolio | 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://avatars.githubusercontent.com">
+  <link rel="preconnect" href="https://images.pexels.com">
+  <link rel="preconnect" href="https://upload.wikimedia.org">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      const own=localStorage.getItem('araf-own-profile-v2');
+      const original=localStorage.getItem('araf-original-portrait-v2');
+      if(own && /^data:image\/(jpeg|png|webp);base64,/i.test(own))window.__arafProfile=own;
+      if(original && /^data:image\/(jpeg|png|webp);base64,/i.test(original))window.__arafOriginalPortrait=original;
+    } catch(e) {}
+  </script>
+  <style>
+    :root{--bg:#0b0e0d;--surface:#111613;--surface-2:#171e17;--lime:#d4f88b;--mint:#92d2b1;--lavender:#c1b6e2;--text:#f2f4ed;--muted:#a4aea0;--dim:#7e8b78;--line:rgba(218,236,211,.12);--font:'Poppins','Helvetica Neue',Arial,sans-serif}
+    *,*::before,*::after{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:105px}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);font-size:14px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    body.modal-open{overflow:hidden}
+    button,input,textarea{font:inherit}
+    button,a{-webkit-tap-highlight-color:transparent}
+    button{cursor:pointer;color:inherit;border:0}
+    a{color:inherit;text-decoration:none}
+    img{max-width:100%;display:block}
+    h1,h2,h3,h4,p,figure{margin:0}
+    ul{list-style:none;margin:0;padding:0}
+    ::selection{background:var(--lime);color:var(--bg)}
+    :focus-visible{outline:2px solid var(--lime);outline-offset:5px}
+    [hidden]{display:none!important}
+    .container{width:calc(100% - 112px);max-width:1240px;margin:0 auto}
+    .icon{width:21px;height:21px;display:inline-block;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0;vertical-align:middle}
+    .accent{color:var(--lime)}
+    .skip-link{position:fixed;left:20px;top:-80px;z-index:200;background:var(--lime);color:var(--bg);padding:12px 20px;border-radius:10px;font-weight:600}
+    .skip-link:focus{top:15px}
+    .eyebrow{display:flex;align-items:center;gap:11px;font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--lime)}
+    .eyebrow::before{content:'';width:24px;height:1px;background:currentColor;flex-shrink:0}
+    .section-number{color:var(--dim);font-weight:400;letter-spacing:1px}
+    .flag-bd{display:inline-block;position:relative;width:23px;height:15px;background:#147d58;border-radius:3px;flex-shrink:0}
+    .flag-bd::after{content:'';position:absolute;width:9px;height:9px;left:7px;top:3px;background:#f05b66;border-radius:50%}
+    .flag-br{display:inline-block;position:relative;width:23px;height:16px;border-radius:3px;background:#38895b;flex-shrink:0;overflow:hidden}
+    .flag-br::before{content:'';position:absolute;inset:2px 3px;background:#f1d76a;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+    .flag-br::after{content:'';position:absolute;width:7px;height:7px;background:#345293;border-radius:50%;left:8px;top:4.5px}
+    .progress-track{position:fixed;inset:0 0 auto;height:2px;z-index:110;pointer-events:none}
+    .scroll-progress{height:100%;background:var(--lime);transform:scaleX(0);transform-origin:left}
+    .site-header{height:85px;position:sticky;top:0;z-index:50;background:rgba(11,14,13,.94);border-bottom:1px solid rgba(218,236,211,.08);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+    .header-inner{height:100%;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand{display:flex;align-items:center;gap:11px;flex-shrink:0}
+    .brand-mark{width:37px;height:37px;border:1px solid rgba(212,248,139,.28);border-radius:11px;display:grid;place-items:center;color:var(--lime);transform:rotate(-6deg);transition:transform .3s}
+    .brand:hover .brand-mark{transform:rotate(3deg)}
+    .brand-mark .icon{width:25px;height:25px;transform:rotate(6deg)}
+    .brand-name{display:block;font-size:28px;line-height:1;font-weight:800;letter-spacing:-1.5px}
+    .brand-name span{color:var(--lime)}
+    .brand-caption{display:block;font-size:7px;letter-spacing:1.7px;color:var(--muted);margin-top:7px;font-weight:500}
+    .nav-links{display:flex;align-items:center;gap:25px}
+    .nav-link{position:relative;font-size:11px;font-weight:500;color:var(--muted);padding:12px 0;transition:color .25s}
+    .nav-link:hover,.nav-link.active{color:var(--text)}
+    .nav-link::after{content:'';position:absolute;bottom:3px;left:50%;width:4px;height:4px;background:var(--lime);border-radius:50%;transform:translateX(-50%) scale(0);transition:transform .25s}
+    .nav-link.active::after{transform:translateX(-50%) scale(1)}
+    .header-location{display:flex;align-items:center;gap:8px;color:#bac5b3;font-size:9px;white-space:nowrap}
+    .status-dot{width:6px;height:6px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(212,248,139,.07);flex-shrink:0}
+    .menu-toggle{display:none;width:41px;height:41px;background:transparent;border:1px solid var(--line);border-radius:10px;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+    .menu-toggle span{width:18px;height:1.5px;background:var(--text);transition:transform .25s}
+    .menu-open .menu-toggle span:first-child{transform:translateY(3.25px) rotate(45deg)}
+    .menu-open .menu-toggle span:last-child{transform:translateY(-3.25px) rotate(-45deg)}
+
+    /* A real, personal portrait in an editorial frame. */
+    .hero{position:relative;padding:54px 0 48px;isolation:isolate}
+    .hero-grid-bg{position:absolute;inset:0 0 0 auto;width:49%;background-image:linear-gradient(rgba(212,248,139,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(212,248,139,.035) 1px,transparent 1px);background-size:43px 43px;mask-image:radial-gradient(ellipse at 65% 45%,#000 10%,transparent 70%);-webkit-mask-image:radial-gradient(ellipse at 65% 45%,#000 10%,transparent 70%);z-index:-1}
+    .hero-layout{display:grid;grid-template-columns:1.23fr 1fr;gap:48px;align-items:center}
+    .hero-copy{min-width:0;position:relative;z-index:2;animation:rise-in .65s both}
+    .hero-eyebrow{display:flex;align-items:center;gap:11px;margin-bottom:22px}
+    .hero-eyebrow .eyebrow{font-size:9px;letter-spacing:1.8px}
+    .hero h1{font-size:clamp(54px,5.6vw,80px);font-weight:700;line-height:1.12;letter-spacing:-3.5px;animation:rise-in .7s .07s both}
+    .name-second{display:block;font-size:.825em;letter-spacing:-2.7px;white-space:nowrap;margin-top:6px}
+    .hero-title{font-size:16px;font-weight:500;color:#d7dfd0;margin-top:22px;letter-spacing:-.2px;animation:rise-in .7s .13s both}
+    .title-divider{color:var(--lime);font-weight:400;padding:0 10px}
+    .hero-description{max-width:450px;font-size:13px;line-height:1.95;color:var(--muted);margin-top:16px;animation:rise-in .7s .2s both}
+    .hero-actions{display:flex;align-items:center;gap:13px;margin-top:26px;animation:rise-in .7s .25s both}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:47px;padding:0 21px;border-radius:9px;font-size:11px;font-weight:600;line-height:1.4;transition:background .25s,border-color .25s,transform .25s,box-shadow .25s;white-space:nowrap}
+    .btn .icon{width:17px;height:17px;transition:transform .25s}
+    .btn:hover .icon{transform:translate(2px,-2px)}
+    .btn-primary{background:var(--lime);border:1px solid var(--lime);color:#16200e}
+    .btn-primary:hover{background:#e2ffab;transform:translateY(-2px);box-shadow:0 7px 24px rgba(212,248,139,.1)}
+    .btn-dark{background:transparent;border:1px solid rgba(218,236,211,.22);color:var(--text)}
+    .btn-dark:hover{background:var(--surface-2);border-color:rgba(212,248,139,.5);transform:translateY(-2px)}
+    .hero-country{display:flex;align-items:center;gap:9px;font-size:10px;color:var(--dim);margin-top:25px;animation:rise-in .7s .3s both}
+    .hero-country .icon{height:13px;width:13px;color:var(--muted)}
+    .small-divider{color:#53604d;padding:0 2px}
+    .hero-art{position:relative;width:100%;max-width:443px;min-width:0;height:446px;justify-self:end;animation:rise-in .75s .12s both}
+    .hero-orbit{position:absolute;width:110%;height:110%;left:-5%;top:-5%;overflow:visible;pointer-events:none;z-index:-1}
+    .orbit-spin{transform-origin:250px 250px;animation:orbit-turn 90s linear infinite}
+    .portrait-wrap{position:absolute;width:318px;height:405px;left:68px;top:21px;border:1px solid rgba(218,236,211,.22);border-radius:150px 150px 19px 19px;padding:8px;background:rgba(22,29,22,.75);transform:rotate(2deg);box-shadow:0 25px 65px rgba(0,0,0,.25)}
+    .portrait-inner{position:relative;height:100%;overflow:hidden;border-radius:143px 143px 13px 13px;background:radial-gradient(ellipse at 50% 25%,#31412b,#111912 76%)}
+    .portrait-fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--lime);padding-bottom:65px}
+    .fallback-initials{font-size:110px;line-height:1.1;font-weight:700;letter-spacing:-10px;padding-right:10px}
+    .fallback-caption{font-size:8px;color:var(--muted);letter-spacing:1.8px;margin-top:16px}
+    .portrait-image{position:relative;height:100%;width:100%;object-fit:contain;object-position:50% 12%;padding:28px 0 54px;transition:transform .6s}
+    .portrait-wrap:hover .portrait-image{transform:scale(1.035)}
+    .portrait-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,15,9,.15),transparent 36%,rgba(6,13,8,.15) 57%,rgba(6,13,8,.97) 100%);pointer-events:none}
+    .portrait-image.is-missing{visibility:hidden}
+    .profile-badge{position:absolute;left:50%;top:24px;transform:translateX(-50%);display:flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.2);background:rgba(9,15,10,.7);border-radius:30px;padding:5px 11px;font-size:7px;letter-spacing:1.5px;color:#eff7e9;white-space:nowrap;backdrop-filter:blur(5px)}
+    .profile-badge::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--lime)}
+    .portrait-caption{position:absolute;left:23px;right:18px;bottom:24px}
+    .caption-kicker{font-size:7px;letter-spacing:1.7px;font-weight:500;color:#cedbc5;margin-bottom:7px}
+    .portrait-name{font-size:25px;font-weight:600;line-height:1.25;letter-spacing:-.8px}
+    .caption-title{font-size:7px;color:#c2ccbd;letter-spacing:1px;margin-top:8px}
+    .photo-edit{position:absolute;right:2px;top:108px;width:41px;height:41px;border-radius:50%;border:4px solid var(--bg);background:var(--lime);color:#1c2713;display:grid;place-items:center;transition:transform .3s;z-index:4}
+    .photo-edit:hover{transform:rotate(-10deg) scale(1.08)}
+    .photo-edit .icon{width:17px;height:17px}
+    .add-photo-link{position:absolute;bottom:-28px;left:74px;display:flex;align-items:center;gap:7px;font-size:9px;color:var(--muted);background:none;padding:6px 0;transition:color .25s}
+    .add-photo-link:hover{color:var(--lime)}
+    .add-photo-link .icon{width:13px;height:13px}
+    .country-note{position:absolute;right:-5px;top:35px;display:flex;align-items:flex-start;gap:9px}
+    .country-note .status-dot{width:5px;height:5px;margin-top:7px;animation:soft-pulse 4s ease-in-out infinite}
+    .country-note p{font-size:8px;line-height:1.8;letter-spacing:1.4px;font-weight:500;color:#bac8b1}
+    .country-note span:not(.status-dot){display:block;font-size:8px;color:var(--dim);margin-top:3px;letter-spacing:.1px}
+    .art-coordinate{position:absolute;left:11px;top:25px;display:flex;align-items:center;gap:7px;font-size:7px;letter-spacing:1.3px;color:var(--dim);writing-mode:vertical-rl;transform:rotate(180deg)}
+    .art-coordinate::before{content:'';height:26px;width:1px;background:var(--line)}
+    .hero-bottom{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:29px}
+    .scroll-cue{display:flex;align-items:center;gap:9px;color:var(--dim);font-size:8px;letter-spacing:1.4px;transition:color .25s}
+    .scroll-cue:hover,.hero-bottom-note:hover{color:var(--lime)}
+    .scroll-cue .icon{width:16px;height:16px;animation:arrow-nudge 3s ease-in-out infinite}
+    .hero-bottom-note{font-size:7px;letter-spacing:1.2px;color:var(--dim);transition:color .25s}
+    .overview{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(17,22,19,.45)}
+    .overview-grid{display:grid;grid-template-columns:.85fr 1.2fr 1.15fr 1fr;padding:25px 0}
+    .overview-item{display:flex;align-items:center;gap:15px;padding:0 27px;border-right:1px solid var(--line)}
+    .overview-item:first-child{padding-left:0}
+    .overview-item:last-child{border-right:0;padding-right:0}
+    .overview-icon{width:34px;height:37px;display:grid;place-items:center;color:var(--lime);flex-shrink:0}
+    .overview-icon .icon{height:25px;width:25px;stroke-width:1.35}
+    .overview-value{display:block;font-size:20px;font-weight:600;line-height:1.3;letter-spacing:-.6px}
+    .overview-label{display:block;font-size:8px;letter-spacing:1.3px;color:var(--dim);margin-top:6px;font-weight:500}
+
+    /* The story, with the same personal portrait. */
+    .section{padding:90px 0}
+    .section-heading{font-size:41px;font-weight:600;line-height:1.25;letter-spacing:-1.7px;margin-top:20px}
+    .section-heading .line{display:block}
+    .section-subtitle{font-size:12px;line-height:1.9;color:var(--muted);max-width:300px}
+    .section-heading-row{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:35px}
+    .section-heading-row .section-subtitle{padding-bottom:4px}
+    .about-layout{display:grid;grid-template-columns:1.05fr .66fr 1.02fr;gap:32px;align-items:center}
+    .about-intro .section-heading{font-size:38px}
+    .about-intro-text{font-size:12px;line-height:1.9;max-width:320px;color:var(--muted);margin-top:21px}
+    .about-note{display:flex;align-items:center;gap:11px;margin-top:26px}
+    .about-note-line{width:24px;height:1px;background:var(--lime)}
+    .about-note p{font-size:11px;color:var(--lime)}
+    .about-note small{font-size:9px;color:var(--dim);margin-top:2px;display:block}
+    .about-portrait-card{border:1px solid rgba(212,248,139,.2);background:linear-gradient(145deg,#182016,#101611);border-radius:17px;padding:11px;overflow:hidden;transition:transform .3s,border-color .3s}
+    .about-portrait-card:hover{transform:translateY(-4px);border-color:rgba(212,248,139,.45)}
+    .about-portrait-image{height:260px;position:relative;border-radius:11px;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#293821,#111912 78%)}
+    .about-portrait-image img{position:relative;z-index:1;width:100%;height:100%;object-fit:contain;object-position:center bottom;padding:5px 8px 0;transition:transform .5s}
+    .about-portrait-card:hover img{transform:scale(1.03)}
+    .about-photo-fallback{position:absolute;inset:0;display:grid;place-items:center;color:var(--lime);font-size:80px;font-weight:700;letter-spacing:-7px;padding-right:7px}
+    .about-portrait-image img.is-missing{visibility:hidden}
+    .about-portrait-card figcaption{padding:13px 3px 4px}
+    .about-portrait-name{font-size:12px;font-weight:600;letter-spacing:-.25px;line-height:1.6}
+    .about-portrait-caption{font-size:7px;color:var(--dim);letter-spacing:.9px;margin-top:4px}
+    .about-copy{min-width:0}
+    .about-lead{font-size:16px;line-height:1.8;letter-spacing:-.3px;color:#d5ddcf}
+    .about-lead strong{font-weight:500;color:var(--text)}
+    .about-body{font-size:12px;color:var(--muted);line-height:1.95;margin-top:17px}
+    .values-row{display:flex;flex-wrap:wrap;gap:13px 18px;padding-top:20px;margin-top:20px;border-top:1px solid var(--line)}
+    .value{display:flex;align-items:center;gap:7px;color:#bcc8b6;font-size:9px}
+    .value .icon{height:15px;width:15px;color:var(--lime);stroke-width:1.5}
+
+    /* Education remains text-first and fully responsive. */
+    .education-section{background:#0e120f;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .journey-timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;position:relative}
+    .journey-timeline::before{content:'';position:absolute;top:0;left:16px;right:16px;height:1px;background:linear-gradient(90deg,var(--line),rgba(212,248,139,.45),rgba(212,248,139,.45))}
+    .chapter{position:relative;padding-top:25px}
+    .chapter::before{content:'';position:absolute;left:23px;top:-4px;width:8px;height:8px;border-radius:50%;background:var(--bg);border:2px solid #59684e;z-index:1}
+    .chapter.current::before{background:var(--lime);border-color:var(--lime);box-shadow:0 0 0 5px rgba(212,248,139,.06)}
+    .chapter-card{height:100%;background:var(--surface);border:1px solid var(--line);border-radius:15px;padding:24px 22px 18px;transition:border-color .3s,background .3s}
+    .chapter.current .chapter-card{border-color:rgba(212,248,139,.29);background:linear-gradient(135deg,#182015,#111612)}
+    .chapter-card:hover{border-color:rgba(212,248,139,.4)}
+    .chapter-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:22px}
+    .chapter-number{font-size:9px;color:var(--dim);font-weight:500;letter-spacing:1px}
+    .chapter-type{font-size:7px;letter-spacing:1.1px;color:#b4c0ad;font-weight:500}
+    .current .chapter-type{color:var(--lime)}
+    .chapter h3{font-size:21px;line-height:1.45;letter-spacing:-.6px;font-weight:500;min-height:92px}
+    .chapter-meta{display:flex;align-items:center;gap:7px;font-size:10px;color:var(--muted);margin-top:13px}
+    .chapter-meta .icon{height:13px;width:13px;color:var(--dim)}
+    .chapter-toggle{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border-top:1px solid var(--line);padding:13px 0 0;margin-top:20px;background:none;text-align:left;color:var(--muted);font-size:9px;transition:color .25s}
+    .chapter-toggle:hover{color:var(--lime)}
+    .chapter-toggle .icon{height:14px;width:14px;color:var(--lime);transition:transform .3s}
+    .chapter-toggle[aria-expanded=true] .icon{transform:rotate(45deg)}
+    .chapter-detail{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .3s,opacity .3s}
+    .chapter-detail>div{overflow:hidden}
+    .chapter-detail p{font-size:11px;line-height:1.9;color:var(--muted);padding-top:13px}
+    .chapter-detail.open{grid-template-rows:1fr;opacity:1}
+    .education-note{display:flex;justify-content:space-between;align-items:center;gap:20px;border-top:1px solid var(--line);margin-top:29px;padding-top:21px}
+    .education-subject{display:flex;align-items:center;gap:10px;font-size:11px;color:#cbd6c3}
+    .education-subject .icon{color:var(--lime);height:18px;width:18px}
+    .education-subject span{color:var(--dim);font-size:8px;letter-spacing:.8px;margin-right:4px}
+    .education-batch{display:flex;align-items:center;gap:8px;font-size:9px;color:var(--muted)}
+    .education-batch::before{content:'';height:5px;width:5px;background:var(--lime);border-radius:50%}
+
+    /* A lightweight photo gallery; all images load only when needed. */
+    .interest-gallery-toolbar{display:flex;justify-content:space-between;align-items:center;gap:20px;margin:30px 0 27px}
+    .interest-filters{display:flex;gap:7px;flex-wrap:wrap}
+    .interest-filter{background:transparent;color:var(--muted);border:1px solid var(--line);border-radius:25px;padding:9px 14px;font-size:9px;font-weight:500;transition:background .25s,color .25s,border-color .25s,transform .25s}
+    .interest-filter:hover{transform:translateY(-2px);border-color:rgba(212,248,139,.45);color:var(--lime)}
+    .interest-filter.active{background:var(--lime);border-color:var(--lime);color:#18220f}
+    #interest-count{font-size:9px;color:var(--dim);white-space:nowrap}
+    .interest-gallery-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:21px}
+    .interest-tile{min-width:0;border:1px solid var(--line);border-radius:17px;background:var(--surface);overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+    .interest-tile:hover{transform:translateY(-5px);border-color:rgba(212,248,139,.36);box-shadow:0 15px 35px rgba(0,0,0,.18)}
+    .interest-image-button{display:block;width:100%;height:200px;position:relative;overflow:hidden;background:linear-gradient(135deg,#203123,#131b15);padding:0;text-align:left}
+    .interest-image-button img{width:100%;height:100%;object-fit:cover;filter:brightness(.88) saturate(.83);transition:transform .7s cubic-bezier(.22,1,.36,1),filter .5s}
+    .interest-image-button:hover img{transform:scale(1.055);filter:brightness(1) saturate(1)}
+    .interest-image-button::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.22),transparent 45%,rgba(0,0,0,.3));pointer-events:none}
+    .image-number{position:absolute;left:15px;top:13px;z-index:2;border:1px solid rgba(255,255,255,.25);border-radius:5px;background:rgba(9,16,11,.45);padding:2px 7px;font-size:8px;color:#f0f5eb;letter-spacing:1px}
+    .image-zoom{position:absolute;right:14px;bottom:14px;z-index:2;width:31px;height:31px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(9,16,11,.6);display:grid;place-items:center;color:var(--text);transition:background .25s,color .25s,transform .25s}
+    .image-zoom .icon{height:15px;width:15px}
+    .interest-image-button:hover .image-zoom{background:var(--lime);color:var(--bg);transform:rotate(5deg)}
+    .interest-tile-content{padding:23px 22px 21px}
+    .interest-category{font-size:7px;font-weight:500;letter-spacing:1.4px;color:var(--lime);margin-bottom:10px}
+    .interest-tile h3{font-size:19px;font-weight:500;line-height:1.4;letter-spacing:-.45px;min-height:54px}
+    .interest-tile-description{font-size:11px;line-height:1.85;color:var(--muted);margin-top:11px}
+    .interest-tile-tags{display:flex;flex-wrap:wrap;gap:7px 14px;font-size:9px;color:#bcc9b4;margin-top:17px}
+    .interest-tile-tags li{display:flex;align-items:center;gap:6px}
+    .interest-tile-tags li::before{content:'';height:3px;width:3px;background:var(--mint);border-radius:50%}
+    .dual-sport-image{display:grid;grid-template-columns:1fr 1fr;gap:2px;position:relative}
+    .dual-sport-image .interest-image-button{height:200px}
+    .sport-image-label{position:absolute;bottom:15px;left:13px;z-index:3;font-size:8px;font-weight:500;letter-spacing:1.2px;color:#f0f5eb}
+    .dual-sport-image>.image-number{z-index:3}
+    .gallery-footnote{display:flex;align-items:center;justify-content:center;gap:8px;font-size:9px;color:var(--dim);margin-top:24px}
+    .gallery-footnote .icon{width:12px;height:12px;color:var(--lime)}
+
+    /* Real, credited athlete photographs are always visible. */
+    .inspiration-section{padding-top:0}
+    .inspiration-section .eyebrow{color:var(--lavender)}
+    .inspiration-grid{display:grid;grid-template-columns:1fr 1fr;gap:23px}
+    .sports-card{min-width:0;border:1px solid var(--line);border-radius:19px;overflow:hidden;background:#111612;transition:border-color .3s,transform .3s}
+    .sports-card:hover{border-color:rgba(212,248,139,.35);transform:translateY(-4px)}
+    .sports-photo{height:310px;position:relative;overflow:hidden;background:linear-gradient(135deg,#233c28,#152018)}
+    .sports-photo img{position:relative;width:100%;height:100%;object-fit:cover;object-position:50% 30%;filter:saturate(.85);transition:transform .8s,filter .5s}
+    .sports-card:hover .sports-photo img{transform:scale(1.035);filter:saturate(1)}
+    .shakib-photo img{object-position:50% 29%}
+    .sports-photo::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,12,7,.3),transparent 45%,rgba(8,14,9,.85));pointer-events:none}
+    .sports-photo-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;color:var(--lime);gap:15px}
+    .sports-photo-fallback .icon{height:65px;width:65px;stroke-width:1}
+    .sports-photo-fallback span{font-size:23px;font-weight:600}
+    .sports-photo img.is-missing{visibility:hidden}
+    .sports-category{position:absolute;left:23px;top:21px;z-index:2;display:flex;align-items:center;gap:8px;font-size:8px;letter-spacing:1.4px;color:#f2f5ed}
+    .sports-category .flag-bd,.sports-category .flag-br{width:21px;height:14px}
+    .sports-source{position:absolute;right:20px;top:18px;width:32px;height:32px;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:rgba(11,17,12,.6);display:grid;place-items:center;z-index:2;transition:background .25s,color .25s}
+    .sports-source:hover{background:var(--lime);color:var(--bg)}
+    .sports-source .icon{width:15px;height:15px}
+    .sports-photo-word{position:absolute;bottom:21px;left:24px;z-index:2;font-size:8px;letter-spacing:1.8px;color:#dce6d5}
+    .sports-info{padding:24px 25px 20px}
+    .sports-info h3{font-size:26px;font-weight:600;line-height:1.25;letter-spacing:-.8px}
+    .sports-role{display:flex;align-items:center;gap:7px;font-size:10px;color:var(--lime);margin-top:10px}
+    .role-dot{height:3px;width:3px;background:var(--dim);border-radius:50%}
+    .sports-description{font-size:12px;color:var(--muted);line-height:1.85;margin-top:14px}
+    .photo-credit{font-size:8px;line-height:1.7;color:var(--dim);margin-top:18px;border-top:1px solid var(--line);padding-top:12px}
+    .photo-credit a{text-decoration:underline;text-decoration-color:rgba(120,132,118,.5);text-underline-offset:3px}
+    .photo-credit a:hover{color:var(--lime)}
+    .family-section{padding:80px 0;border-top:1px solid var(--line)}
+    .family-layout{display:grid;grid-template-columns:.9fr 1.15fr;gap:95px;align-items:center}
+    .family-intro .section-heading{font-size:41px}
+    .family-intro p{font-size:12px;line-height:1.9;max-width:330px;color:var(--muted);margin-top:20px}
+    .family-rooted{display:flex;align-items:center;gap:8px;font-size:8px;color:var(--dim);letter-spacing:1.5px;margin-top:26px}
+    .family-rooted .icon{height:15px;width:15px;color:var(--lime)}
+    .family-list{border-top:1px solid var(--line)}
+    .family-member{display:flex;align-items:center;padding:21px 0;border-bottom:1px solid var(--line);transition:padding-left .3s}
+    .family-member:hover{padding-left:7px}
+    .family-role{font-size:8px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-bottom:4px}
+    .family-name{font-size:18px;font-weight:500;letter-spacing:-.4px;line-height:1.5}
+    .member-number{margin-left:auto;padding-left:12px;font-size:8px;color:#4e5c49}
+
+    /* A clear purpose and a quiet closing. */
+    .vision-section{padding:0 0 77px}
+    .vision-panel{position:relative;overflow:hidden;border:1px solid rgba(212,248,139,.22);border-radius:23px;background:radial-gradient(ellipse at 90% 50%,rgba(134,175,92,.1),transparent 55%),#11190f;padding:48px 50px}
+    .vision-panel::after{content:'';position:absolute;width:440px;height:440px;right:-120px;bottom:-250px;border:1px solid rgba(212,248,139,.07);border-radius:50%;pointer-events:none}
+    .vision-layout{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center}
+    .vision-panel .section-heading{font-size:38px;line-height:1.35;letter-spacing:-1.5px;margin-top:21px}
+    .vision-text{max-width:540px;font-size:12px;line-height:1.95;color:#b1bfa8;margin-top:21px}
+    .vision-signoff{display:flex;align-items:center;gap:10px;font-size:10px;color:#d4dfca;margin-top:23px}
+    .vision-signoff .icon{width:17px;height:17px;color:var(--lime)}
+    .vision-compass{width:235px;height:235px;position:relative;justify-self:center}
+    .compass-outer{position:absolute;inset:23px;border:1px solid rgba(212,248,139,.22);border-radius:50%}
+    .compass-inner{position:absolute;inset:48px;border:1px dashed rgba(212,248,139,.16);border-radius:50%}
+    .compass-inner::before,.compass-inner::after{content:'';position:absolute;background:rgba(212,248,139,.13)}
+    .compass-inner::before{height:1px;left:14px;right:14px;top:50%}
+    .compass-inner::after{width:1px;top:14px;bottom:14px;left:50%}
+    .compass-arrow{position:absolute;inset:73px;display:grid;place-items:center;color:var(--lime);transition:transform .6s}
+    .compass-arrow .icon{height:67px;width:67px;stroke-width:1.1;transform:rotate(-15deg)}
+    .vision-panel:hover .compass-arrow{transform:translate(5px,-5px) rotate(5deg)}
+    .compass-label{position:absolute;font-size:7px;letter-spacing:1.7px;color:#bdcdb1;font-weight:500}
+    .compass-label.top{top:0;left:50%;transform:translateX(-50%)}
+    .compass-label.right{right:-5px;top:50%;transform:translateY(-50%)}
+    .compass-label.bottom{bottom:0;left:50%;transform:translateX(-50%)}
+    .compass-label.left{left:-5px;top:50%;transform:translateY(-50%)}
+    .compass-dot,.compass-center{position:absolute;width:5px;height:5px;background:var(--lime);border-radius:50%;left:calc(50% - 2.5px)}
+    .compass-dot{top:43px}.compass-center{top:calc(50% - 2.5px)}
+    .closing{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:39px 0 43px;border-top:1px solid var(--line)}
+    .closing h2{font-size:28px;font-weight:500;letter-spacing:-1px;line-height:1.4}
+    .closing p{font-size:11px;color:var(--dim);margin-top:8px}
+    .back-top{display:flex;align-items:center;gap:13px;border:1px solid var(--line);border-radius:9px;padding:12px 15px;font-size:10px;color:#c3cdbc;transition:background .25s,border-color .25s}
+    .back-top:hover{background:var(--surface-2);border-color:rgba(212,248,139,.4)}
+    .back-top .icon{height:16px;width:16px;color:var(--lime)}
+    .site-footer{background:#090c0a;border-top:1px solid var(--line)}
+    .footer-top{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:25px 0}
+    .footer-title{font-size:10px;color:#c6d0bf;font-weight:500}
+    .footer-title span{color:var(--dim);padding:0 6px}
+    .footer-location{display:flex;align-items:center;gap:8px;font-size:9px;color:var(--dim)}
+    .footer-location .flag-bd{width:17px;height:11px;border-radius:2px}
+    .footer-location .flag-bd::after{width:6px;height:6px;left:5px;top:2.5px}
+    .footer-actions{display:flex;align-items:center;gap:18px}
+    .footer-action{display:flex;align-items:center;gap:7px;padding:5px 0;background:none;font-size:9px;color:#adb9a5;transition:color .25s}
+    .footer-action:hover{color:var(--lime)}
+    .footer-action .icon{height:13px;width:13px}
+    .footer-bottom{display:flex;align-items:center;justify-content:space-between;gap:20px;border-top:1px solid rgba(218,236,211,.06);padding:14px 0 18px;font-size:8px;color:#75816e;line-height:1.8}
+
+    /* Small, tasteful motion. No animation library. */
+    .js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.22,1,.36,1)}
+    .js [data-reveal].revealed{opacity:1;transform:translateY(0)}
+    .reveal-delay-1{transition-delay:.07s!important}.reveal-delay-2{transition-delay:.14s!important}
+    .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,15px);opacity:0;pointer-events:none;z-index:150;display:flex;align-items:center;gap:9px;background:#e0f7bd;color:#18240f;border:1px solid #f0ffd7;border-radius:11px;padding:12px 18px;box-shadow:0 12px 35px rgba(0,0,0,.3);font-size:11px;max-width:calc(100% - 32px);width:max-content;transition:opacity .25s,transform .25s}
+    .toast.show{transform:translate(-50%,0);opacity:1}
+    .toast .icon{height:17px;width:17px}
+    .floating-top{position:fixed;right:23px;bottom:24px;width:42px;height:42px;border:1px solid rgba(212,248,139,.4);border-radius:50%;background:#152012;color:var(--lime);z-index:40;display:grid;place-items:center;visibility:hidden;opacity:0;transform:translateY(15px);pointer-events:none;transition:opacity .25s,transform .25s,visibility .25s}
+    .floating-top.visible{visibility:visible;opacity:1;transform:translateY(0);pointer-events:auto}
+    .floating-top:hover{background:var(--lime);color:var(--bg);transform:translateY(-3px)}
+    dialog{color:var(--text);background:#111712;border:1px solid rgba(212,248,139,.24);border-radius:20px;width:480px;max-width:calc(100% - 32px);max-height:calc(100dvh - 32px);padding:31px;margin:auto;box-shadow:0 25px 90px rgba(0,0,0,.5);overflow:auto}
+    dialog:not([open]){display:none}
+    dialog::backdrop{background:rgba(3,7,4,.84);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px)}
+    dialog[open]{animation:dialog-in .25s both}
+    .dialog-close{position:absolute;right:16px;top:16px;width:31px;height:31px;display:grid;place-items:center;background:#1d271b;color:#bfcdb6;border:1px solid var(--line);border-radius:50%}
+    .dialog-close:hover{color:var(--lime);border-color:rgba(212,248,139,.4)}
+    .dialog-close .icon{height:15px;width:15px}
+    .dialog-kicker{font-size:8px;color:var(--lime);letter-spacing:1.6px;font-weight:500;margin-bottom:12px}
+    .dialog-title{font-size:27px;font-weight:600;letter-spacing:-.9px;line-height:1.3;padding-right:20px}
+    .dialog-description{font-size:12px;color:var(--muted);line-height:1.9;margin-top:10px}
+    .upload-zone{border:1px dashed rgba(212,248,139,.35);border-radius:13px;background:#0c120d;text-align:center;padding:21px 18px;margin-top:21px;transition:background .2s,border-color .2s}
+    .upload-zone.dragging{background:#1d2b15;border-color:var(--lime)}
+    .upload-preview{position:relative;width:94px;height:108px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#1c2a18;display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--lime);margin:0 auto 13px}
+    .upload-preview .icon{height:29px;width:29px;stroke-width:1.3;margin-bottom:5px}
+    .upload-preview span{font-size:7px;letter-spacing:1px}
+    .upload-preview img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:2px}
+    .upload-zone-title{font-size:11px;font-weight:500;word-break:break-word}
+    .upload-zone-note{font-size:9px;color:var(--dim);margin-top:4px}
+    .choose-photo{padding:8px 10px;border-radius:6px;background:none;color:var(--lime);font-size:11px;font-weight:500;margin-top:8px}
+    .choose-photo:hover{background:rgba(212,248,139,.07)}
+    .background-option{display:flex;align-items:center;justify-content:center;gap:7px;font-size:8px;color:var(--muted);margin-top:10px;cursor:pointer}
+    .background-option input{accent-color:var(--lime)}
+    .photo-error{font-size:10px;line-height:1.7;color:#f3b3a7;margin-top:10px}
+    .privacy-note{display:flex;align-items:flex-start;gap:7px;font-size:9px;line-height:1.8;color:var(--muted);margin-top:15px}
+    .privacy-note .icon{height:13px;width:13px;color:var(--lime);margin-top:2px}
+    .dialog-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:21px}
+    .dialog-actions .btn{min-height:43px;font-size:11px;padding:0 15px;gap:8px;flex-grow:1}
+    .btn:disabled{opacity:.45;cursor:not-allowed;transform:none;box-shadow:none}
+    .reset-photo{display:block;background:none;color:var(--dim);font-size:9px;text-decoration:underline;text-underline-offset:4px;margin:13px auto 0;padding:4px}
+    .reset-photo:hover{color:var(--lime)}
+    .export-dialog{width:700px}
+    .html-source{display:block;width:100%;height:250px;min-height:150px;resize:vertical;margin-top:19px;border:1px solid var(--line);border-radius:10px;background:#090f0a;color:#cbd9c3;padding:15px;font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:10px;line-height:1.6;white-space:pre;tab-size:2}
+    .export-feedback{font-size:10px;color:var(--lime);margin-top:12px}
+    .export-feedback:empty{display:none}
+    .export-note{font-size:9px;color:var(--dim);line-height:1.8;margin-top:13px}
+    .photo-viewer-dialog{width:940px;padding:25px}
+    .photo-viewer-dialog .dialog-kicker{padding-right:40px}
+    .photo-viewer-stage{height:min(60dvh,570px);min-height:180px;display:grid;place-items:center;position:relative;background:#090f0a;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:17px}
+    #photo-viewer-image{width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .3s}
+    #photo-viewer-image.ready{opacity:1}
+    #photo-viewer-status{position:absolute;font-size:10px;color:var(--muted);text-align:center;max-width:80%;background:rgba(9,15,10,.8);padding:8px 12px;border-radius:6px}
+    .photo-viewer-caption{font-size:17px;font-weight:500;margin-top:17px;letter-spacing:-.4px}
+    .photo-viewer-footer{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:16px}
+    .viewer-arrow{width:37px;height:37px;display:grid;place-items:center;border:1px solid var(--line);border-radius:50%;background:transparent;color:var(--text);transition:background .2s,color .2s}
+    .viewer-arrow:hover{background:var(--lime);color:var(--bg)}
+    .viewer-arrow .icon{width:17px;height:17px}
+    .viewer-prev .icon{transform:rotate(180deg)}
+    #photo-viewer-count{font-size:10px;letter-spacing:1px;color:var(--muted)}
+    @keyframes rise-in{from{opacity:0;transform:translateY(17px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes orbit-turn{to{transform:rotate(360deg)}}
+    @keyframes soft-pulse{0%,100%{box-shadow:0 0 0 3px rgba(212,248,139,.06)}50%{box-shadow:0 0 0 6px rgba(212,248,139,.11)}}
+    @keyframes arrow-nudge{0%,75%,100%{transform:translateY(0)}85%{transform:translateY(3px)}}
+    @keyframes dialog-in{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+
+    @media(min-width:1450px){.hero{padding-top:65px;padding-bottom:57px}.hero h1{font-size:82px}.hero-art{height:454px}}
+    @media(max-width:1180px){.container{width:calc(100% - 80px)}.nav-links{gap:20px}.header-location{display:none}.hero-layout{gap:28px;grid-template-columns:1.22fr 1fr}.hero h1{font-size:67px;letter-spacing:-3px}.name-second{font-size:.8em;letter-spacing:-2.4px}.hero-art{height:436px;max-width:402px}.portrait-wrap{width:290px;height:383px;left:54px}.portrait-name{font-size:23px}.country-note{right:-3px}.country-note p{font-size:7px}.hero-title{font-size:14px}.overview-item{padding:0 19px;gap:12px}.overview-value{font-size:18px}.about-layout{gap:24px}.about-intro .section-heading{font-size:34px}.about-lead{font-size:15px}.about-portrait-image{height:248px}.about-portrait-name{font-size:11px}.family-layout{gap:65px}.vision-panel{padding:41px}.vision-panel .section-heading{font-size:34px}.interest-tile-content{padding:21px 18px}.interest-tile h3{font-size:18px}}
+    @media(max-width:1000px){.container{width:calc(100% - 64px)}.site-header{height:79px}.nav-links{gap:23px}.hero{padding:51px 0 46px}.hero-layout{gap:21px;grid-template-columns:1.27fr 1fr}.hero h1{font-size:59px;letter-spacing:-2.4px}.name-second{font-size:.79em;letter-spacing:-2px}.hero-eyebrow .eyebrow{font-size:8px;letter-spacing:1.2px}.hero-art{height:420px;max-width:350px}.portrait-wrap{width:266px;height:355px;left:46px;top:23px}.portrait-name{font-size:21px}.portrait-caption{left:19px;bottom:22px}.caption-kicker{font-size:6px}.caption-title{font-size:6px}.country-note{top:20px;right:-3px;gap:6px}.country-note p{font-size:6px;letter-spacing:1.1px}.country-note span:not(.status-dot){font-size:6px}.photo-edit{right:0;top:99px;width:37px;height:37px}.add-photo-link{left:48px;font-size:8px}.hero-description{font-size:12px;max-width:390px}.hero-actions{gap:9px}.btn{font-size:10px;padding:0 16px;gap:11px}.overview-item{padding:0 15px;gap:10px}.overview-value{font-size:16px}.overview-label{font-size:7px;letter-spacing:1px}.overview-icon{width:28px}.overview-icon .icon{width:22px;height:22px}.section{padding:78px 0}.section-heading{font-size:36px}.about-layout{grid-template-columns:1fr 1fr;gap:27px}.about-intro{grid-column:1/-1}.about-intro .section-heading{font-size:39px}.about-intro-text{max-width:530px}.about-note{margin-top:20px}.about-portrait-card{width:100%;max-width:275px;justify-self:center}.about-portrait-image{height:258px}.about-portrait-name{font-size:12px}.about-lead{font-size:17px}.section-subtitle{max-width:245px}.chapter-card{padding:22px 18px 17px}.chapter h3{font-size:19px;min-height:112px}.chapter-top{flex-direction:column;align-items:flex-start;gap:5px;margin-bottom:16px}.interest-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.interest-image-button,.dual-sport-image .interest-image-button{height:210px}.sports-photo{height:275px}.sports-info{padding:22px}.sports-info h3{font-size:23px}.family-name{font-size:16px}.family-layout{gap:43px}.vision-panel{padding:35px}.vision-panel .section-heading{font-size:30px}.vision-compass{width:208px;height:208px}.compass-arrow{inset:65px}.compass-arrow .icon{height:57px;width:57px}.vision-text{font-size:11px}.interest-gallery-toolbar{align-items:flex-start;flex-direction:column;gap:14px}.footer-location{display:none}}
+    @media(max-width:820px){html{scroll-padding-top:94px}.container{width:calc(100% - 48px)}.site-header{height:74px}.menu-toggle{display:flex}.brand-name{font-size:27px}.brand-mark{width:34px;height:34px}.nav-links{position:absolute;top:84px;left:24px;right:24px;display:flex;flex-direction:column;align-items:stretch;gap:0;background:#131b13;border:1px solid rgba(212,248,139,.24);border-radius:14px;padding:12px;box-shadow:0 20px 40px rgba(0,0,0,.35);visibility:hidden;opacity:0;transform:translateY(-8px);transition:opacity .2s,transform .2s,visibility .2s}.menu-open .nav-links{visibility:visible;opacity:1;transform:translateY(0)}.nav-link{padding:11px 13px;font-size:13px;border-radius:7px}.nav-link.active,.nav-link:hover{color:var(--lime);background:rgba(212,248,139,.05)}.nav-link::after{left:auto;right:15px;bottom:50%;transform:translateY(50%) scale(0)}.nav-link.active::after{transform:translateY(50%) scale(1)}.hero{padding:45px 0 44px}.hero-layout{grid-template-columns:1fr;gap:32px}.hero-copy{text-align:center}.hero-eyebrow{justify-content:center;margin-bottom:20px}.hero-eyebrow .eyebrow{font-size:9px;letter-spacing:1.5px}.hero h1{font-size:68px;line-height:1.09;letter-spacing:-3px}.name-second{font-size:.78em;letter-spacing:-2.3px;margin-top:8px}.hero-title{font-size:15px;margin-top:21px}.hero-description{font-size:13px;max-width:430px;margin:15px auto 0}.hero-actions{justify-content:center;margin-top:23px;gap:11px}.btn{font-size:11px;min-height:46px;padding:0 19px}.hero-country{justify-content:center;font-size:9px;margin-top:23px}.hero-art{height:426px;max-width:391px;justify-self:center;margin-top:1px}.portrait-wrap{width:285px;height:372px;left:59px;top:21px}.portrait-name{font-size:23px}.portrait-caption{left:22px;bottom:22px}.caption-kicker{font-size:7px}.caption-title{font-size:7px}.country-note{top:23px;right:-2px;gap:7px}.country-note p{font-size:7px;letter-spacing:1.2px}.country-note span:not(.status-dot){font-size:7px}.photo-edit{right:1px;top:101px;width:40px;height:40px}.add-photo-link{left:60px;font-size:9px;bottom:-23px}.hero-bottom{margin-top:35px;justify-content:center}.hero-bottom-note{display:none}.scroll-cue{font-size:7px;letter-spacing:1.2px}.hero-grid-bg{width:100%;mask-image:radial-gradient(ellipse at 50% 75%,#000 10%,transparent 68%);-webkit-mask-image:radial-gradient(ellipse at 50% 75%,#000 10%,transparent 68%)}.overview-grid{grid-template-columns:1fr 1fr;padding:0}.overview-item{padding:21px 19px!important;gap:13px}.overview-item:first-child,.overview-item:nth-child(3){padding-left:0!important}.overview-item:nth-child(2){border-right:0}.overview-item:nth-child(-n+2){border-bottom:1px solid var(--line)}.overview-icon{width:30px;height:33px}.overview-value{font-size:19px}.overview-label{font-size:7px;letter-spacing:1.2px}.section{padding:68px 0}.section-heading-row{align-items:flex-start;gap:22px;margin-bottom:28px}.section-heading{font-size:34px}.section-subtitle{font-size:11px;max-width:230px;padding-top:31px!important}.about-intro .section-heading{font-size:37px}.about-lead{font-size:16px}.about-body{font-size:13px}.values-row{gap:12px 15px}.value{font-size:10px}.about-portrait-image{height:248px}.chapter-type{font-size:7px}.chapter-meta{font-size:9px}.chapter-toggle{font-size:8px}.education-subject{font-size:10px}.education-subject span{font-size:7px}.education-batch{font-size:8px}.interest-tile h3{font-size:19px;min-height:54px}.interest-tile-description{font-size:12px}.interest-tile-tags{font-size:10px}.interest-filter{font-size:10px;padding:9px 13px}.gallery-footnote{font-size:9px}.inspiration-section{padding-top:0}.sports-photo{height:245px}.sports-info h3{font-size:22px}.sports-description{font-size:11px}.family-layout{gap:31px}.family-intro .section-heading{font-size:34px}.family-name{font-size:15px}.family-member{padding:19px 0}.family-role{font-size:7px}.vision-panel{padding:32px 28px}.vision-layout{grid-template-columns:1.4fr 1fr;gap:13px}.vision-panel .section-heading{font-size:28px}.vision-text{font-size:11px}.vision-compass{width:190px;height:190px}.compass-arrow{inset:59px}.compass-arrow .icon{width:55px;height:55px}.compass-label{font-size:6px;letter-spacing:1.3px}.closing h2{font-size:24px}.footer-title{font-size:9px}.footer-action{font-size:9px}.footer-actions{gap:13px}}
+    @media(max-width:620px){.container{width:calc(100% - 40px)}.nav-links{left:20px;right:20px}.hero{padding-top:37px}.hero h1{font-size:57px;letter-spacing:-2.6px}.name-second{font-size:.76em;letter-spacing:-2px}.hero-title{font-size:13px;margin-top:20px}.hero-description{font-size:12px;max-width:370px;line-height:1.85}.hero-actions .btn{font-size:10px;padding:0 15px;gap:9px;min-height:44px}.hero-country{margin-top:21px;font-size:9px}.hero-art{max-width:373px;height:411px}.portrait-wrap{width:274px;height:359px;left:54px;top:21px}.portrait-name{font-size:22px}.portrait-caption{left:20px;bottom:21px}.caption-title{font-size:6px}.add-photo-link{left:56px;font-size:8px}.hero-bottom{margin-top:34px}.overview-item{padding:20px 10px!important;gap:11px}.overview-value{font-size:17px}.overview-label{font-size:6px;letter-spacing:1px}.overview-icon{width:26px}.overview-icon .icon{width:22px;height:22px}.section{padding:61px 0}.eyebrow{font-size:8px;letter-spacing:1.7px;gap:9px}.eyebrow::before{width:20px}.section-heading-row{display:block;margin-bottom:24px}.section-heading{font-size:32px;line-height:1.3;letter-spacing:-1.2px}.section-heading-row .section-subtitle{padding:0!important;max-width:350px;margin-top:12px;font-size:12px}.about-layout{grid-template-columns:1fr;gap:25px}.about-intro{grid-column:auto}.about-intro .section-heading{font-size:33px}.about-intro-text{font-size:12px;margin-top:17px}.about-note p{font-size:11px}.about-portrait-card{max-width:none;width:100%;display:grid;grid-template-columns:.9fr 1.1fr;align-items:center;gap:22px;padding:10px 17px 10px 10px}.about-portrait-image{height:181px}.about-portrait-card figcaption{padding:5px 0}.about-portrait-name{font-size:18px;line-height:1.45;letter-spacing:-.5px}.about-portrait-caption{font-size:7px;line-height:1.9;letter-spacing:.7px;margin-top:9px}.about-lead{font-size:17px;line-height:1.8}.about-body{font-size:13px;line-height:1.9}.values-row{gap:13px 22px}.journey-timeline{grid-template-columns:1fr;gap:17px;padding-left:16px}.journey-timeline::before{top:8px;bottom:35px;left:0;right:auto;width:1px;height:auto;background:linear-gradient(180deg,var(--line),rgba(212,248,139,.4),rgba(212,248,139,.4))}.chapter{padding-top:0}.chapter::before{left:-20px;top:29px}.chapter-card{padding:22px}.chapter-top{flex-direction:row;align-items:center;margin-bottom:14px}.chapter-type{font-size:8px}.chapter h3{font-size:21px;min-height:0;max-width:360px;line-height:1.45}.chapter-meta{font-size:10px;margin-top:12px}.chapter-toggle{font-size:10px;margin-top:17px;padding-top:12px}.chapter-detail p{font-size:12px}.education-note{flex-direction:column;align-items:flex-start;gap:12px}.education-subject{font-size:11px}.education-subject span{font-size:8px}.education-batch{font-size:9px;margin-left:28px}.interest-gallery-grid{grid-template-columns:1fr;gap:17px}.interest-gallery-toolbar{gap:13px;margin:24px 0}.interest-filters{gap:6px}.interest-filter{font-size:9px;padding:8px 11px}.interest-image-button,.dual-sport-image .interest-image-button{height:205px}.interest-tile-content{padding:22px}.interest-tile h3{font-size:21px;min-height:0;letter-spacing:-.5px}.interest-category{font-size:8px}.interest-tile-description{font-size:12px;line-height:1.85}.interest-tile-tags{font-size:10px;margin-top:15px}.gallery-footnote{font-size:8px;line-height:1.8;align-items:flex-start}.inspiration-section{padding-top:0}.inspiration-grid{grid-template-columns:1fr;gap:22px}.sports-photo{height:310px}.sports-info{padding:23px}.sports-info h3{font-size:26px}.sports-role{font-size:11px}.sports-description{font-size:12px;line-height:1.85}.sports-photo-word{font-size:8px}.family-section{padding:61px 0}.family-layout{grid-template-columns:1fr;gap:25px}.family-intro .section-heading{font-size:33px}.family-intro p{font-size:12px;max-width:380px;margin-top:17px}.family-rooted{margin-top:19px}.family-name{font-size:17px}.family-role{font-size:8px}.family-member{padding:20px 0}.vision-section{padding-bottom:59px}.vision-panel{padding:29px 24px}.vision-layout{grid-template-columns:1fr;gap:31px}.vision-panel .section-heading{font-size:30px;line-height:1.35;letter-spacing:-1px}.vision-text{font-size:12px;line-height:1.9;max-width:none}.vision-signoff{font-size:10px}.vision-compass{width:210px;height:210px}.compass-arrow{inset:65px}.compass-arrow .icon{width:61px;height:61px}.compass-label{font-size:7px;letter-spacing:1.6px}.closing{padding:32px 0;align-items:flex-start;gap:17px}.closing h2{font-size:23px;line-height:1.45;max-width:250px}.closing p{font-size:10px;max-width:230px}.back-top{font-size:9px;gap:8px;padding:10px 11px;margin-top:3px}.footer-top{flex-direction:column;align-items:flex-start;gap:17px;padding:23px 0}.footer-title{font-size:10px}.footer-location{display:flex;font-size:9px}.footer-actions{gap:22px}.footer-action{font-size:10px}.footer-bottom{flex-direction:column;align-items:flex-start;gap:6px;font-size:8px;padding:13px 0 17px}dialog{padding:27px 23px}.dialog-title{font-size:25px}.dialog-description{font-size:12px}.dialog-actions .btn{font-size:10px}.html-source{height:215px}.toast{font-size:10px;padding:11px 14px;bottom:18px}.floating-top{right:16px;bottom:18px;width:39px;height:39px}.photo-viewer-dialog{padding:22px 17px}.photo-viewer-stage{height:55dvh}.photo-viewer-caption{font-size:15px}.viewer-arrow{width:40px;height:40px}}
+    @media(max-width:380px){.container{width:calc(100% - 34px)}.hero h1{font-size:50px}.name-second{font-size:.76em;letter-spacing:-1.8px}.hero-title{font-size:12px}.hero-description{font-size:12px}.hero-art{max-width:325px;height:391px}.portrait-wrap{width:254px;height:339px;left:44px}.portrait-name{font-size:20px}.portrait-caption{left:18px;bottom:20px}.caption-kicker{font-size:6px}.caption-title{font-size:5.8px}.add-photo-link{left:46px;font-size:8px}.profile-badge{font-size:6px}.country-note p{font-size:6px}.country-note span:not(.status-dot){font-size:6px}.overview-value{font-size:15px}.overview-icon{width:23px}.overview-icon .icon{width:20px;height:20px}.overview-item{gap:8px;padding:18px 8px!important}.overview-label{font-size:5.8px;letter-spacing:.9px}.about-intro .section-heading,.family-intro .section-heading{font-size:30px}.about-portrait-card{gap:15px;padding-right:13px}.about-portrait-image{height:161px}.about-portrait-name{font-size:16px}.about-portrait-caption{font-size:6px;letter-spacing:.5px}.section-heading{font-size:29px}.vision-panel{padding:27px 20px}.vision-panel .section-heading{font-size:27px}.sports-photo{height:280px}.family-name{font-size:15px}.closing h2{font-size:20px}.back-top{font-size:8px;padding:10px;gap:7px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js [data-reveal]{opacity:1;transform:none}.orbit-spin{animation:none}}
+    @media print{.site-header,.progress-track,.hero-actions,.photo-edit,.add-photo-link,.hero-bottom,.footer-actions,.back-top,.floating-top,dialog,.toast{display:none!important}body{background:#0b0e0d;print-color-adjust:exact;-webkit-print-color-adjust:exact}.container{width:100%}.js [data-reveal]{opacity:1!important;transform:none!important}.section{padding:35px 0}.hero{padding-top:15px}}
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+    <defs>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 4v16m-6-6 6 6 6-6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V4m-6 6 6-6 6 6"/></symbol>
+      <symbol id="i-bat" viewBox="0 0 24 24"><path d="m6 16 9-10 4 4-10 9-3-3Zm8-9 4-5 3 3-5 4M3 21l4-4M3 3v5m-2.5-2.5h5"/><circle cx="5" cy="11" r="1.5"/></symbol>
+      <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M6 15l4-4 4 2 6-8m-5 0h5v5"/></symbol>
+      <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6c4 3 8 3 12 0v-6m4-2v8"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="m15 4 5 5M4 20l5-1L21 7l-5-5L4 14l-1 7 1-1Z"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7" r="3.5"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/></symbol>
+      <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="7" r="3"/><path d="M3 21v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6m2 4a5 5 0 0 1 3 5v2"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20 5c-3-3-6-1-8 1-2-2-5-4-8-1-4 4 1 9 8 15 7-6 12-11 8-15Z"/></symbol>
+      <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/></symbol>
+      <symbol id="i-growth" viewBox="0 0 24 24"><path d="M12 21v-9m0 4C5 16 3 12 3 6c6 0 9 3 9 8m0 2c0-7 3-11 9-12 0 7-3 11-9 12"/></symbol>
+      <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m17 7-3 7-7 3 3-7 7-3Z"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M12 16V3M7 8l5-5 5 5M4 16v5h16v-5"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 17v4h16v-4"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V3H3v13h5"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+      <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m12 7 5 4-2 6H9l-2-6 5-4Zm0 0V3m5 8 4-2m-6 8 3 3m-9-3-3 3m1-9L3 10"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18m-13 4h2m4 0h2m-8 3h2"/></symbol>
+    </defs>
+  </svg>
+  <div class="progress-track" aria-hidden="true"><div class="scroll-progress" id="scroll-progress"></div></div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="Araf's portfolio — home"><span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#i-bat"/></svg></span><span><span class="brand-name">araf<span>.</span></span><span class="brand-caption">PERSONAL PORTFOLIO / 2026</span></span></a>
+      <nav class="nav-links" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#home" data-nav="home">Home</a><a class="nav-link" href="#about" data-nav="about">About</a><a class="nav-link" href="#education" data-nav="education">Education</a><a class="nav-link" href="#interests" data-nav="interests">Interests</a><a class="nav-link" href="#inspiration" data-nav="inspiration">Inspiration</a><a class="nav-link" href="#vision" data-nav="vision">Vision</a>
+      </nav>
+      <div class="header-location"><span class="status-dot" aria-hidden="true"></span>Always learning</div>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-layout">
+          <div class="hero-copy">
+            <div class="hero-eyebrow"><span class="flag-bd" aria-label="Bangladesh flag"></span><span class="eyebrow">A student with a vision</span></div>
+            <h1 id="hero-name">Iftekhar<span class="name-second">Chowdhury <span class="accent">Araf<span class="name-dot">.</span></span></span></h1>
+            <p class="hero-title">Student <span class="title-divider">|</span> Economics Enthusiast</p>
+            <p class="hero-description">Growing through knowledge. Guided by purpose.<br>A curious student from Bangladesh, building a meaningful future.</p>
+            <div class="hero-actions"><a href="#about" class="btn btn-primary">Explore my journey <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a><a href="#vision" class="btn btn-dark">My vision <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a></div>
+            <div class="hero-country"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>Bangladesh <span class="small-divider">·</span> SSC Batch 2026</div>
+          </div>
+          <div class="hero-art" id="hero-art">
+            <svg class="hero-orbit" viewBox="0 0 500 500" fill="none" aria-hidden="true"><circle cx="260" cy="248" r="222" stroke="rgba(212,248,139,.1)"/><circle class="orbit-spin" cx="260" cy="248" r="235" stroke="rgba(212,248,139,.17)" stroke-dasharray="2 9"/><path d="M414 61h23m-11.5-11.5v23M39 351h15m-7.5-7.5v15" stroke="rgba(212,248,139,.35)"/></svg>
+            <span class="art-coordinate" aria-hidden="true">A LIFE IN PROGRESS — 2026</span>
+            <div class="country-note"><span class="status-dot" aria-hidden="true"></span><div><p>BASED IN<br>BANGLADESH</p><span>Rooted here. Dreaming big.</span></div></div>
+            <div class="portrait-wrap"><div class="portrait-inner"><div class="portrait-fallback" aria-hidden="true"><span class="fallback-initials">IA</span><span class="fallback-caption">IFTEKHAR C. ARAF</span></div><img class="portrait-image" id="portrait-image" data-profile-image data-portable-image src="https://avatars.githubusercontent.com/u/350570024?v=4&s=480" alt="Iftekhar Chowdhury Araf’s personal profile photograph" width="480" height="480" fetchpriority="high" decoding="async"><div class="portrait-shade" aria-hidden="true"></div><span class="profile-badge">THIS IS ME</span><div class="portrait-caption"><p class="caption-kicker">THE PERSON BEHIND THE PORTFOLIO</p><p class="portrait-name">Iftekhar Chowdhury<br>Araf<span class="accent">.</span></p><p class="caption-title">LEARNING TODAY. GROWING TOMORROW.</p></div></div></div>
+            <button type="button" class="photo-edit" data-open-profile aria-label="Change your profile photo" title="Change your photo"><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg></button>
+            <button type="button" class="add-photo-link" data-open-profile><svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg><span id="add-photo-label">Change profile photo</span></button>
+          </div>
+        </div>
+        <div class="hero-bottom"><a class="scroll-cue" href="#about"><svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg>SCROLL TO GET TO KNOW ME</a><a class="hero-bottom-note" href="#inspiration">A LITTLE INSPIRATION — NEYMAR & SHAKIB <span class="accent">↘</span></a></div>
+      </div>
+    </section>
+
+    <div class="overview" aria-label="At a glance"><div class="container overview-grid">
+      <div class="overview-item"><span class="overview-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><div><span class="overview-value">2026</span><span class="overview-label">SSC BATCH</span></div></div>
+      <div class="overview-item"><span class="overview-icon"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><div><span class="overview-value">Economics</span><span class="overview-label">FAVOURITE SUBJECT</span></div></div>
+      <div class="overview-item"><span class="overview-icon"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg></span><div><span class="overview-value">Humanities</span><span class="overview-label">ACADEMIC GROUP</span></div></div>
+      <div class="overview-item"><span class="overview-icon"><span class="flag-bd" aria-hidden="true"></span></span><div><span class="overview-value">Bangladesh</span><span class="overview-label">WHERE I CALL HOME</span></div></div>
+    </div></div>
+
+    <section class="section about-section" id="about" aria-labelledby="about-heading">
+      <div class="container about-layout">
+        <div class="about-intro" data-reveal><p class="eyebrow"><span class="section-number">01 /</span> About me</p><h2 class="section-heading" id="about-heading">A curious mind.<span class="line">A <span class="accent">meaningful journey.</span></span></h2><p class="about-intro-text">A little about who I am, what I believe, and the future I'm working towards.</p><div class="about-note"><span class="about-note-line" aria-hidden="true"></span><div><p lang="bn">আরও জানব। আরও এগিয়ে যাব।</p><small>Learning never stops.</small></div></div></div>
+        <figure class="about-portrait-card reveal-delay-1" data-reveal><div class="about-portrait-image"><span class="about-photo-fallback" aria-hidden="true">IA</span><img data-profile-image data-portable-image src="https://avatars.githubusercontent.com/u/350570024?v=4&s=480" alt="Iftekhar Chowdhury Araf’s own profile photograph" width="480" height="480" loading="lazy" decoding="async"></div><figcaption><p class="about-portrait-name">Iftekhar Chowdhury Araf<span class="accent">.</span></p><p class="about-portrait-caption">STUDENT · ECONOMICS ENTHUSIAST</p></figcaption></figure>
+        <div class="about-copy reveal-delay-2" data-reveal><p class="about-lead">I'm <strong>Iftekhar Chowdhury Araf</strong>, a student from <strong>Bangladesh</strong>. I'm interested in education, economics, technology, and personal development.</p><p class="about-body">I believe in learning new things, gaining knowledge, and building a meaningful future. For me, growth is a daily practice: stay curious, keep learning, and never lose sight of what matters.</p><div class="values-row"><span class="value"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg>Curiosity</span><span class="value"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Knowledge</span><span class="value"><svg class="icon" aria-hidden="true"><use href="#i-growth"/></svg>Purpose</span></div></div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education" aria-labelledby="education-heading">
+      <div class="container">
+        <div class="section-heading-row" data-reveal><div><p class="eyebrow"><span class="section-number">02 /</span> Education</p><h2 class="section-heading" id="education-heading">The journey, chapter<br>by <span class="accent">chapter.</span></h2></div><p class="section-subtitle">A foundation in learning.<br>A future full of possibilities.</p></div>
+        <div class="journey-timeline">
+          <article class="chapter" data-reveal><div class="chapter-card"><div class="chapter-top"><span class="chapter-number">CHAPTER 01</span><span class="chapter-type">PRIMARY SCHOOL</span></div><h3>Feni Pilot Adarsha Government Primary School</h3><p class="chapter-meta"><svg class="icon" aria-hidden="true"><use href="#i-book"/></svg>Where learning began</p><button class="chapter-toggle" type="button" aria-expanded="false" aria-controls="chapter-primary">Explore this chapter <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="chapter-detail" id="chapter-primary"><div><p>My first steps in education, at Feni Pilot Adarsha Government Primary School.</p></div></div></div></article>
+          <article class="chapter reveal-delay-1" data-reveal><div class="chapter-card"><div class="chapter-top"><span class="chapter-number">CHAPTER 02</span><span class="chapter-type">SECONDARY SCHOOL</span></div><h3>Dhorkora High School</h3><p class="chapter-meta"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>SSC Batch 2026</p><button class="chapter-toggle" type="button" aria-expanded="false" aria-controls="chapter-secondary">Explore this chapter <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="chapter-detail" id="chapter-secondary"><div><p>My secondary education at Dhorkora High School, working towards my SSC milestone in 2026.</p></div></div></div></article>
+          <article class="chapter current reveal-delay-2" data-reveal><div class="chapter-card"><div class="chapter-top"><span class="chapter-number">CHAPTER 03</span><span class="chapter-type">CURRENT COLLEGE · NOW</span></div><h3>Chouddagram Government College</h3><p class="chapter-meta"><svg class="icon" aria-hidden="true"><use href="#i-cap"/></svg>Humanities group</p><button class="chapter-toggle" type="button" aria-expanded="false" aria-controls="chapter-college">Explore this chapter <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><div class="chapter-detail" id="chapter-college"><div><p>Studying Humanities at Chouddagram Government College, with a genuine interest in Economics.</p></div></div></div></article>
+        </div>
+        <div class="education-note" data-reveal><p class="education-subject"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg><span>FAVOURITE SUBJECT</span>Economics</p><p class="education-batch">SSC 2026 <span class="small-divider">/</span> Always a student</p></div>
+      </div>
+    </section>
+
+    <section class="section photo-interests" id="interests" aria-labelledby="interests-heading">
+      <div class="container">
+        <div class="section-heading-row" data-reveal><div><p class="eyebrow"><span class="section-number">03 /</span> My interests</p><h2 class="section-heading" id="interests-heading">A little curiosity.<br>A world of <span class="accent">possibilities.</span></h2></div><p class="section-subtitle">The things I love.<br>The ideas that keep me growing.</p></div>
+        <div class="interest-gallery-toolbar" data-reveal><div class="interest-filters" role="group" aria-label="Filter interests"><button type="button" class="interest-filter active" data-filter="all" aria-pressed="true">All interests</button><button type="button" class="interest-filter" data-filter="knowledge" aria-pressed="false">Knowledge</button><button type="button" class="interest-filter" data-filter="technology" aria-pressed="false">Technology</button><button type="button" class="interest-filter" data-filter="sports" aria-pressed="false">Sports</button><button type="button" class="interest-filter" data-filter="growth" aria-pressed="false">Growth & faith</button></div><p id="interest-count" aria-live="polite">6 stories to explore</p></div>
+        <div class="interest-gallery-grid" id="interest-gallery">
+          <article class="interest-tile" data-interest-category="knowledge" data-reveal><button class="interest-image-button" type="button" data-view-photo data-caption="Economics & financial knowledge" data-full-src="https://images.pexels.com/photos/6801639/pexels-photo-6801639.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View economics and financial knowledge photograph"><img data-portable-image src="https://images.pexels.com/photos/6801639/pexels-photo-6801639.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=340&q=70" alt="Financial charts, a calculator and currency on a study desk" width="600" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="image-number">01</span><span class="image-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></button><div class="interest-tile-content"><p class="interest-category">KNOWLEDGE & PERSPECTIVE</p><h3>Economics & financial knowledge</h3><p class="interest-tile-description">Understanding the choices that shape people, communities, and our world.</p><ul class="interest-tile-tags"><li>Economics</li><li>Financial knowledge</li></ul></div></article>
+          <article class="interest-tile" data-interest-category="technology" data-reveal><button class="interest-image-button" type="button" data-view-photo data-caption="Technology & computers" data-full-src="https://images.pexels.com/photos/2473183/pexels-photo-2473183.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View technology and computers photograph"><img data-portable-image src="https://images.pexels.com/photos/2473183/pexels-photo-2473183.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=340&q=70" alt="A laptop computer with a colorful digital display in a dark workspace" width="600" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="image-number">02</span><span class="image-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></button><div class="interest-tile-content"><p class="interest-category">BUILD WHAT’S NEXT</p><h3>Technology & computers</h3><p class="interest-tile-description">Exploring digital tools and the possibilities of a changing world.</p><ul class="interest-tile-tags"><li>Technology</li><li>Computers</li></ul></div></article>
+          <article class="interest-tile" data-interest-category="knowledge" data-reveal><button class="interest-image-button" type="button" data-view-photo data-caption="Education & self-development" data-full-src="https://images.pexels.com/photos/289737/pexels-photo-289737.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View education and learning photograph"><img data-portable-image src="https://images.pexels.com/photos/289737/pexels-photo-289737.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=340&q=70" alt="Open books and a tablet on a desk, representing education and learning" width="600" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="image-number">03</span><span class="image-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></button><div class="interest-tile-content"><p class="interest-category">LEARN. REFLECT. IMPROVE.</p><h3>Education & self-development</h3><p class="interest-tile-description">Learning with intention. Becoming a little better every day.</p><ul class="interest-tile-tags"><li>Education</li><li>Self-development</li></ul></div></article>
+          <article class="interest-tile" data-interest-category="sports" data-reveal><div class="dual-sport-image"><button class="interest-image-button" type="button" data-view-photo data-caption="Football — a love for the game" data-full-src="https://images.pexels.com/photos/47343/the-ball-stadion-horn-corner-47343.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View football photograph"><img data-portable-image src="https://images.pexels.com/photos/47343/the-ball-stadion-horn-corner-47343.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=400&h=340&q=70" alt="A football on green grass beside a corner flag" width="400" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="sport-image-label">FOOTBALL</span></button><button class="interest-image-button" type="button" data-view-photo data-caption="Cricket — a love for the game" data-full-src="https://images.pexels.com/photos/28758998/pexels-photo-28758998.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View cricket photograph"><img data-portable-image src="https://images.pexels.com/photos/28758998/pexels-photo-28758998.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=400&h=340&q=70" alt="A cricketer batting outdoors on a sunny field" width="400" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="sport-image-label">CRICKET</span></button><span class="image-number">04</span></div><div class="interest-tile-content"><p class="interest-category">ENERGY & TEAMWORK</p><h3>Football & cricket</h3><p class="interest-tile-description">The joy of the game, the energy of the field, and the spirit of teamwork.</p><ul class="interest-tile-tags"><li>Football</li><li>Cricket</li></ul></div></article>
+          <article class="interest-tile" data-interest-category="growth" data-reveal><button class="interest-image-button" type="button" data-view-photo data-caption="Islamic knowledge — faith and reflection" data-full-src="https://images.pexels.com/photos/36188880/pexels-photo-36188880.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View Islamic knowledge photograph"><img data-portable-image src="https://images.pexels.com/photos/36188880/pexels-photo-36188880.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=340&q=70" alt="An open Quran on a stand with soft sunlight in a peaceful setting" width="600" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="image-number">05</span><span class="image-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></button><div class="interest-tile-content"><p class="interest-category">FAITH & REFLECTION</p><h3>Islamic knowledge</h3><p class="interest-tile-description">Exploring faith and finding reflection, values, and purpose in everyday life.</p><ul class="interest-tile-tags"><li>Islamic knowledge</li></ul></div></article>
+          <article class="interest-tile" data-interest-category="growth" data-reveal><button class="interest-image-button" type="button" data-view-photo data-caption="Growth with purpose — one step at a time" data-full-src="https://images.pexels.com/photos/6415724/pexels-photo-6415724.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=1200&h=800&q=80" aria-label="View personal growth photograph"><img data-portable-image src="https://images.pexels.com/photos/6415724/pexels-photo-6415724.jpeg?auto=compress&cs=tinysrgb&fit=crop&w=600&h=340&q=70" alt="A walking path through green hills and distant mountains, representing personal growth" width="600" height="340" loading="lazy" decoding="async" fetchpriority="low"><span class="image-number">06</span><span class="image-zoom"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></button><div class="interest-tile-content"><p class="interest-category">BETTER, EVERY DAY</p><h3>Growth with purpose</h3><p class="interest-tile-description">Keep learning, build meaningful habits, and help others with kindness.</p><ul class="interest-tile-tags"><li>Self-development</li><li>Education & kindness</li></ul></div></article>
+        </div>
+        <p class="gallery-footnote" data-reveal><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg>Click any photograph for a closer look. A personal world, seen in pictures.</p>
+      </div>
+    </section>
+
+    <section class="section inspiration-section" id="inspiration" aria-labelledby="inspiration-heading">
+      <div class="container">
+        <div class="section-heading-row" data-reveal><div><p class="eyebrow"><span class="section-number">04 /</span> Favourite personalities</p><h2 class="section-heading" id="inspiration-heading">Greatness inspires <span class="accent">growth.</span></h2></div><p class="section-subtitle">A little inspiration.<br>A lot of heart.</p></div>
+        <div class="inspiration-grid">
+          <article class="sports-card"><div class="sports-photo neymar-photo"><div class="sports-photo-fallback" aria-hidden="true"><svg class="icon"><use href="#i-ball"/></svg><span>Neymar Jr.</span></div><img data-portable-image src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg/500px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg" alt="Neymar Jr. wearing Brazil's national football team jersey during a match against Austria in 2018" width="500" height="750" loading="eager" fetchpriority="low" decoding="async"><span class="sports-category"><span class="flag-br" aria-label="Brazil flag"></span> FOOTBALL</span><a class="sports-source" href="https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg" target="_blank" rel="noopener noreferrer" aria-label="Neymar Jr. photograph source and license" title="Photograph source & license"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><span class="sports-photo-word">CREATIVITY. COURAGE. FLAIR.</span></div><div class="sports-info"><h3>Neymar Jr.</h3><p class="sports-role">Footballer <span class="role-dot"></span> Brazil</p><p class="sports-description">The imagination, creativity, and confidence he brings to football make him a favourite personality.</p><p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg" target="_blank" rel="noopener noreferrer">Julia Engel / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Cropped & color-treated</p></div></article>
+          <article class="sports-card"><div class="sports-photo shakib-photo"><div class="sports-photo-fallback" aria-hidden="true"><svg class="icon"><use href="#i-bat"/></svg><span>Shakib Al Hasan</span></div><img data-portable-image src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Shakib_Al_Hasan_%284%29_%28cropped%29.jpg/500px-Shakib_Al_Hasan_%284%29_%28cropped%29.jpg" alt="Bangladeshi cricketer Shakib Al Hasan in the Bangladesh national cricket team jersey" width="500" height="667" loading="eager" fetchpriority="low" decoding="async"><span class="sports-category"><span class="flag-bd" aria-label="Bangladesh flag"></span> CRICKET</span><a class="sports-source" href="https://commons.wikimedia.org/wiki/File:Shakib_Al_Hasan_(4)_(cropped).jpg" target="_blank" rel="noopener noreferrer" aria-label="Shakib Al Hasan photograph source and license" title="Photograph source & license"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></a><span class="sports-photo-word">FOCUS. HARD WORK. BANGLADESH.</span></div><div class="sports-info"><h3>Shakib Al Hasan</h3><p class="sports-role">Cricketer <span class="role-dot"></span> Bangladesh</p><p class="sports-description">A favourite cricketer whose dedication and performances are a source of inspiration.</p><p class="photo-credit">Photo: <a href="https://commons.wikimedia.org/wiki/File:Shakib_Al_Hasan_(4)_(cropped).jpg" target="_blank" rel="noopener noreferrer">Nurunnaby Chowdhury (Hasive) / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 4.0</a> · Cropped & color-treated</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section family-section" id="family" aria-labelledby="family-heading">
+      <div class="container family-layout">
+        <div class="family-intro" data-reveal><p class="eyebrow"><span class="section-number">05 /</span> My family</p><h2 class="section-heading" id="family-heading">My roots.<span class="line">My <span class="accent">strength.</span></span></h2><p>The people who shaped my values and continue to be a part of my journey. A foundation of love, support, and gratitude.</p><span class="family-rooted"><svg class="icon" aria-hidden="true"><use href="#i-heart"/></svg>ROOTED IN LOVE</span></div>
+        <div class="family-list reveal-delay-1" data-reveal><div class="family-member"><div><p class="family-role">Father</p><h3 class="family-name">Md. Belal Hossain Chowdhury</h3></div><span class="member-number" aria-hidden="true">01</span></div><div class="family-member"><div><p class="family-role">Mother</p><h3 class="family-name">Runa Begum</h3></div><span class="member-number" aria-hidden="true">02</span></div><div class="family-member"><div><p class="family-role">Brother</p><h3 class="family-name">Arafat Chowdhury Eyamin</h3></div><span class="member-number" aria-hidden="true">03</span></div></div>
+      </div>
+    </section>
+
+    <section class="vision-section" id="vision" aria-labelledby="vision-heading"><div class="container"><div class="vision-panel" data-reveal><div class="vision-layout"><div><p class="eyebrow"><span class="section-number">06 /</span> My vision</p><h2 class="section-heading" id="vision-heading">Knowledge in my mind.<br>Honesty in my heart.<br><span class="accent">Kindness in my actions.</span></h2><p class="vision-text">To become a knowledgeable, honest, and responsible person who contributes positively to society and helps others through education and kindness.</p><p class="vision-signoff"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>Learning today. Helping tomorrow.</p></div><div class="vision-compass" aria-label="My guiding values: knowledge, honesty, purpose, and kindness"><span class="compass-outer" aria-hidden="true"></span><span class="compass-inner" aria-hidden="true"></span><span class="compass-dot" aria-hidden="true"></span><span class="compass-center" aria-hidden="true"></span><span class="compass-label top">KNOWLEDGE</span><span class="compass-label right">HONESTY</span><span class="compass-label bottom">PURPOSE</span><span class="compass-label left">KINDNESS</span><span class="compass-arrow"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"/></svg></span></div></div></div><div class="closing" data-reveal><div><h2>The story is still being written<span class="accent">.</span></h2><p>Thanks for taking the time to get to know me.</p></div><a class="back-top" href="#home">Back to top <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></a></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-top"><p class="footer-title">Personal Portfolio <span>|</span> 2026</p><p class="footer-location"><span class="flag-bd" aria-hidden="true"></span>Made with purpose in Bangladesh</p><div class="footer-actions"><button type="button" class="footer-action" data-copy-html title="Copy the complete website HTML"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg>Copy HTML</button><button type="button" class="footer-action" data-download-html title="Download the complete index.html file"><svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>Download HTML</button></div></div><div class="footer-bottom"><p>© 2026 Iftekhar Chowdhury Araf. A personal space, always growing.</p><p>Learning with curiosity. Growing with purpose.</p></div></div></footer>
+
+  <dialog id="profile-dialog" aria-labelledby="profile-title" aria-describedby="profile-description">
+    <button type="button" class="dialog-close" data-close-dialog aria-label="Close photo settings"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button>
+    <p class="dialog-kicker">IFTEKHAR CHOWDHURY ARAF</p><h2 class="dialog-title" id="profile-title">Your photo. Your portfolio<span class="accent">.</span></h2><p class="dialog-description" id="profile-description">Choose your own photograph. Your portrait appears in the hero and About sections.</p>
+    <div class="upload-zone" id="upload-zone" role="group" aria-label="Choose your profile photo"><div class="upload-preview"><svg class="icon" id="upload-placeholder" aria-hidden="true"><use href="#i-user"/></svg><span id="upload-placeholder-label">YOUR PORTRAIT</span><img id="upload-preview-image" alt="Preview of your selected profile photo" hidden></div><p class="upload-zone-title" id="upload-file-name">Choose your own profile photo</p><p class="upload-zone-note">JPG, PNG or WebP · Up to 10 MB</p><input type="file" id="profile-input" accept="image/jpeg,image/png,image/webp" hidden><button class="choose-photo" type="button" id="choose-photo">Choose a photo ↑</button><label class="background-option"><input type="checkbox" id="remove-background" checked>Match the dark frame by removing the white background</label></div>
+    <p class="photo-error" id="photo-error" role="alert" hidden></p><p class="privacy-note"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Your selected photo stays in this browser. No server upload. Copy or download the HTML to include it in your saved website.</p>
+    <div class="dialog-actions"><button type="button" class="btn btn-primary" id="save-photo" disabled>Use this photo <svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></button><button type="button" class="btn btn-dark" data-close-dialog>Cancel</button></div><button type="button" class="reset-photo" id="reset-photo" hidden>Restore my original profile photograph</button>
+  </dialog>
+
+  <dialog class="export-dialog" id="export-dialog" aria-labelledby="export-title" aria-describedby="export-description"><button type="button" class="dialog-close" data-close-dialog aria-label="Close HTML export"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button><p class="dialog-kicker">ONE FILE. YOUR WHOLE PORTFOLIO.</p><h2 class="dialog-title" id="export-title">Your complete website<span class="accent">.</span></h2><p class="dialog-description" id="export-description">All HTML, styling, JavaScript, your details, and your portrait. Copy the code or save it as index.html.</p><textarea class="html-source" id="html-source" readonly spellcheck="false" aria-label="Complete portfolio HTML source code"></textarea><div class="dialog-actions"><button type="button" class="btn btn-primary" id="copy-source">Copy all HTML <svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button><button type="button" class="btn btn-dark" id="download-source">Download .html <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg></button></div><p class="export-feedback" id="export-feedback" role="status" aria-live="polite"></p><p class="export-note">Photographs are embedded when available. Any remaining remote images and the optional Poppins font need internet. The page's text, layout, and controls work offline.</p></dialog>
+
+  <dialog class="photo-viewer-dialog" id="photo-viewer" aria-labelledby="photo-viewer-caption"><button type="button" class="dialog-close" data-close-dialog aria-label="Close photograph viewer"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></button><p class="dialog-kicker">CURIOSITY, UP CLOSE</p><div class="photo-viewer-stage"><img id="photo-viewer-image" alt="" width="1200" height="800"><p id="photo-viewer-status" role="status">Loading photograph…</p></div><h2 class="photo-viewer-caption" id="photo-viewer-caption">A closer look</h2><div class="photo-viewer-footer"><button type="button" class="viewer-arrow viewer-prev" id="viewer-prev" aria-label="Previous photograph"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button><p id="photo-viewer-count">1 / 7</p><button type="button" class="viewer-arrow" id="viewer-next" aria-label="Next photograph"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button></div></dialog>
+  <button type="button" class="floating-top" id="floating-top" aria-label="Back to top" title="Back to top"><svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg></button>
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span id="toast-message"></span></div>
+
+  <script>
+  (function(){
+    'use strict';
+    const $=(s,r=document)=>r.querySelector(s);
+    const $$=(s,r=document)=>Array.from(r.querySelectorAll(s));
+    const root=document.documentElement;
+    const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const ownAvatar='https://avatars.githubusercontent.com/u/350570024?v=4&s=480';
+    const ownProfilePage='https://raw.githubusercontent.com/Iftekhar50/Iftekhar50.github.io/main/iftekhar_chowdhury_araf_website.html';
+    const ownKey='araf-own-profile-v2';
+    const originalKey='araf-original-portrait-v2';
+    const profileImages=$$('[data-profile-image]');
+    const heroPortrait=$('#portrait-image');
+    let customPhoto=false;
+    let selectedPhoto='';
+    let originalPrepared='';
+    let pendingPhoto='';
+    let pendingOriginal='';
+    let pendingFile=null;
+    let profileVersion=0;
+    let previousFocus;
+    let toastTimer;
+    let scrollQueued=false;
+    let exporting=false;
+    let exportedHTML='';
+    const validPhoto=s=>typeof s==='string' && /^data:image\/(jpeg|png|webp);base64,/i.test(s);
+
+    function toast(message){clearTimeout(toastTimer);$('#toast-message').textContent=message;$('#toast').classList.add('show');toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),3400);}
+    function watchImage(img){img.addEventListener('error',()=>img.classList.add('is-missing'));img.addEventListener('load',()=>img.classList.remove('is-missing'));if(img.complete&&!img.naturalWidth)img.classList.add('is-missing');}
+    $$('img').forEach(watchImage);
+    function setProfileImages(source){profileImages.forEach(img=>{img.classList.remove('is-missing');if(img.getAttribute('src')!==source)img.src=source;});}
+
+    function fitName(){const name=$('.name-second');name.style.fontSize='';const available=$('.hero-copy').clientWidth;if(available&&name.scrollWidth>available)name.style.fontSize=(parseFloat(getComputedStyle(name).fontSize)*((available-2)/name.scrollWidth))+'px';}
+    fitName();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitName);
+    let fitFrame;window.addEventListener('resize',()=>{cancelAnimationFrame(fitFrame);fitFrame=requestAnimationFrame(fitName);},{passive:true});
+
+    const menuButton=$('#menu-toggle');
+    function closeMenu(){root.classList.remove('menu-open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation');}
+    menuButton.addEventListener('click',()=>{const open=root.classList.toggle('menu-open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation':'Open navigation');});
+    $$('.nav-link').forEach(a=>a.addEventListener('click',closeMenu));
+    document.addEventListener('click',e=>{if(!e.target.closest('.site-header'))closeMenu();});
+    window.addEventListener('resize',()=>{if(innerWidth>820)closeMenu();},{passive:true});
+    const navSections=['home','about','education','interests','inspiration','vision'];
+    function updateScroll(){const y=scrollY;const max=root.scrollHeight-innerHeight;$('#scroll-progress').style.transform='scaleX('+(max>0?Math.min(y/max,1):0)+')';$('#floating-top').classList.toggle('visible',y>550);let active='home';navSections.forEach(id=>{if(document.getElementById(id).getBoundingClientRect().top<=155)active=id;});if(y+innerHeight>=root.scrollHeight-25)active='vision';$$('[data-nav]').forEach(a=>{const current=a.dataset.nav===active;a.classList.toggle('active',current);if(current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});scrollQueued=false;}
+    window.addEventListener('scroll',()=>{if(!scrollQueued){scrollQueued=true;requestAnimationFrame(updateScroll);}},{passive:true});
+    $('#floating-top').addEventListener('click',()=>window.scrollTo({top:0,behavior:reduced?'auto':'smooth'}));updateScroll();
+    const revealElements=$$('[data-reveal]');
+    if('IntersectionObserver' in window&&!reduced){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('revealed');observer.unobserve(entry.target);}}),{threshold:.04,rootMargin:'0px 0px 20px 0px'});revealElements.forEach(el=>observer.observe(el));}else revealElements.forEach(el=>el.classList.add('revealed'));
+
+    $$('.chapter-toggle').forEach(button=>button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';$$('.chapter-toggle').forEach(other=>{other.setAttribute('aria-expanded','false');const panel=document.getElementById(other.getAttribute('aria-controls'));panel.classList.remove('open');panel.setAttribute('aria-hidden','true');});if(!open){button.setAttribute('aria-expanded','true');const panel=document.getElementById(button.getAttribute('aria-controls'));panel.classList.add('open');panel.setAttribute('aria-hidden','false');}}));
+    $$('.chapter-detail').forEach(panel=>panel.setAttribute('aria-hidden','true'));
+
+    const filterButtons=$$('[data-filter]');
+    filterButtons.forEach(button=>button.addEventListener('click',()=>{filterButtons.forEach(other=>{const selected=other===button;other.classList.toggle('active',selected);other.setAttribute('aria-pressed',String(selected));});const category=button.dataset.filter;let count=0;$$('[data-interest-category]').forEach(tile=>{const show=category==='all'||tile.dataset.interestCategory===category;tile.hidden=!show;if(show){count++;tile.classList.add('revealed');if(!reduced&&tile.animate)tile.animate([{opacity:.25,transform:'translateY(10px)'},{opacity:1,transform:'translateY(0)'}],{duration:280,easing:'ease-out'});}});$('#interest-count').textContent=count+(count===1?' story to explore':' stories to explore');}));
+
+    function showDialog(dialog){previousFocus=document.activeElement;closeMenu();if(typeof dialog.showModal==='function')dialog.showModal();else dialog.setAttribute('open','');document.body.classList.add('modal-open');}
+    function closeDialog(dialog){if(typeof dialog.close==='function')dialog.close();else dialog.removeAttribute('open');document.body.classList.remove('modal-open');if(previousFocus&&previousFocus.isConnected)previousFocus.focus({preventScroll:true});}
+    $$('[data-close-dialog]').forEach(button=>button.addEventListener('click',()=>closeDialog(button.closest('dialog'))));
+    $$('dialog').forEach(dialog=>{dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog(dialog);}});dialog.addEventListener('close',()=>document.body.classList.remove('modal-open'));});
+    document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeMenu();const open=$('dialog[open]');if(open)closeDialog(open);}});
+
+    function decodeImage(source,cors=false){return new Promise((resolve,reject)=>{const img=new Image();if(cors&&/^https?:/i.test(source))img.crossOrigin='anonymous';img.onload=()=>resolve(img);img.onerror=reject;img.src=source;});}
+    // Only the background connected to the edges is removed, preserving white clothing.
+    function transparentBackground(img){
+      const ratio=Math.min(1,640/img.naturalWidth,720/img.naturalHeight);const canvas=document.createElement('canvas');const w=canvas.width=Math.max(1,Math.round(img.naturalWidth*ratio));const h=canvas.height=Math.max(1,Math.round(img.naturalHeight*ratio));const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(img,0,0,w,h);const pixels=ctx.getImageData(0,0,w,h);const data=pixels.data;const size=w*h;const visited=new Uint8Array(size);const queue=new Int32Array(size);let head=0,tail=0;
+      function white(index){const n=index*4;const min=Math.min(data[n],data[n+1],data[n+2]);const max=Math.max(data[n],data[n+1],data[n+2]);return data[n+3]>0&&min>220&&max-min<32;}
+      function add(index){if(!visited[index]&&white(index)){visited[index]=1;queue[tail++]=index;}}
+      for(let x=0;x<w;x++){add(x);add((h-1)*w+x);}for(let y=0;y<h;y++){add(y*w);add(y*w+w-1);}
+      while(head<tail){const index=queue[head++];data[index*4+3]=0;const x=index%w,y=Math.floor(index/w);if(x>0)add(index-1);if(x<w-1)add(index+1);if(y>0)add(index-w);if(y<h-1)add(index+w);}
+      ctx.putImageData(pixels,0,0);return canvas.toDataURL('image/webp',.9);
+    }
+    function saveOriginal(source){originalPrepared=source;setProfileImages(source);try{localStorage.setItem(originalKey,source);}catch(e){}}
+    async function prepareOwnPortrait(source,version){try{const img=await decodeImage(source,!source.startsWith('data:'));if(customPhoto||version!==profileVersion)return;saveOriginal(transparentBackground(img));}catch(e){/* The visible original portrait remains available. */}}
+    async function loadOwnPortrait(){
+      const version=profileVersion;await prepareOwnPortrait(ownAvatar,version);if(customPhoto||version!==profileVersion||navigator.onLine===false)return;
+      const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),3500);
+      try{const response=await fetch(ownProfilePage,{signal:controller.signal,cache:'force-cache'});if(!response.ok)return;const html=await response.text();const doc=new DOMParser().parseFromString(html,'text/html');const portrait=Array.from(doc.images).find(img=>/Iftekhar Chowdhury Araf/i.test(img.alt)&&validPhoto(img.getAttribute('src')));if(portrait&&!customPhoto&&version===profileVersion)await prepareOwnPortrait(portrait.getAttribute('src'),version);}catch(e){}finally{clearTimeout(timeout);}
+    }
+    const savedOwn=window.__arafProfile;
+    if(validPhoto(savedOwn)){customPhoto=true;selectedPhoto=savedOwn;setProfileImages(savedOwn);$('#reset-photo').hidden=false;}
+    else if(validPhoto(window.__arafOriginalPortrait)){originalPrepared=window.__arafOriginalPortrait;setProfileImages(originalPrepared);}else{const run=()=>{setTimeout(loadOwnPortrait,150);};if('requestIdleCallback' in window)requestIdleCallback(run,{timeout:900});else run();}
+
+    function previewUpload(source){const image=$('#upload-preview-image');if(source){image.src=source;image.hidden=false;$('#upload-placeholder').hidden=true;$('#upload-placeholder-label').hidden=true;}else{image.hidden=true;image.removeAttribute('src');$('#upload-placeholder').hidden=false;$('#upload-placeholder-label').hidden=false;}}
+    $$('[data-open-profile]').forEach(button=>button.addEventListener('click',()=>{pendingPhoto='';pendingOriginal='';pendingFile=null;$('#profile-input').value='';$('#save-photo').disabled=true;$('#upload-file-name').textContent='Choose your own profile photo';$('#reset-photo').hidden=!customPhoto;previewUpload(selectedPhoto||originalPrepared||ownAvatar);photoError('');showDialog($('#profile-dialog'));}));
+    function photoError(message){$('#photo-error').textContent=message;$('#photo-error').hidden=!message;}
+    $('#choose-photo').addEventListener('click',()=>$('#profile-input').click());
+    const zone=$('#upload-zone');['dragenter','dragover'].forEach(event=>zone.addEventListener(event,e=>{e.preventDefault();zone.classList.add('dragging');}));['dragleave','drop'].forEach(event=>zone.addEventListener(event,e=>{e.preventDefault();zone.classList.remove('dragging');}));
+    zone.addEventListener('drop',e=>{if(e.dataTransfer.files[0])processUpload(e.dataTransfer.files[0]);});$('#profile-input').addEventListener('change',e=>{if(e.target.files[0])processUpload(e.target.files[0]);});
+    async function updatePending(){if(!pendingOriginal)return;try{let source=pendingOriginal;if($('#remove-background').checked)source=transparentBackground(await decodeImage(pendingOriginal));pendingPhoto=source;previewUpload(source);$('#save-photo').disabled=false;}catch(e){photoError('Please try a different photograph.');}}
+    async function processUpload(file){
+      photoError('');$('#save-photo').disabled=true;
+      if(!/^image\/(jpeg|png|webp)$/i.test(file.type)&&!/\.(jpe?g|png|webp)$/i.test(file.name)){photoError('Please choose a JPG, PNG, or WebP photograph.');return;}
+      if(file.size>10*1024*1024){photoError('Please choose a photograph smaller than 10 MB.');return;}
+      pendingFile=file;$('#upload-file-name').textContent='Preparing your photo…';const url=URL.createObjectURL(file);
+      try{const img=await decodeImage(url);const ratio=Math.min(1,850/img.naturalWidth,1000/img.naturalHeight);const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.naturalWidth*ratio));canvas.height=Math.max(1,Math.round(img.naturalHeight*ratio));canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);pendingOriginal=canvas.toDataURL('image/webp',.86);await updatePending();$('#upload-file-name').textContent=file.name;}catch(e){photoError('This image couldn’t be opened. Please try another photo.');$('#upload-file-name').textContent='Choose your own profile photo';}finally{URL.revokeObjectURL(url);}
+    }
+    $('#remove-background').addEventListener('change',updatePending);
+    $('#save-photo').addEventListener('click',()=>{if(!validPhoto(pendingPhoto))return;profileVersion++;customPhoto=true;selectedPhoto=pendingPhoto;setProfileImages(selectedPhoto);let saved=true;try{localStorage.setItem(ownKey,selectedPhoto);}catch(e){saved=false;}closeDialog($('#profile-dialog'));toast(saved?'Your photo is saved in your portfolio.':'Your photo is added! Download the HTML to keep it saved.');});
+    $('#reset-photo').addEventListener('click',()=>{profileVersion++;customPhoto=false;selectedPhoto='';try{localStorage.removeItem(ownKey);}catch(e){}setProfileImages(originalPrepared||ownAvatar);if(!originalPrepared)loadOwnPortrait();closeDialog($('#profile-dialog'));toast('Your original profile photograph has been restored.');});
+
+    const viewablePhotos=$$('[data-view-photo]');let photoIndex=0,viewerToken=0;
+    function renderPhoto(index){photoIndex=(index+viewablePhotos.length)%viewablePhotos.length;const button=viewablePhotos[photoIndex];const thumbnail=$('img',button);const image=$('#photo-viewer-image');const token=++viewerToken;$('#photo-viewer-caption').textContent=button.dataset.caption;$('#photo-viewer-count').textContent=(photoIndex+1)+' / '+viewablePhotos.length;image.classList.remove('ready');$('#photo-viewer-status').hidden=false;$('#photo-viewer-status').textContent='Loading photograph…';image.alt=thumbnail.alt;image.onload=()=>{if(token===viewerToken){image.classList.remove('is-missing');image.classList.add('ready');$('#photo-viewer-status').hidden=true;}};image.onerror=()=>{if(token===viewerToken)$('#photo-viewer-status').textContent='Could not load this photograph. Please try another.';};image.src=thumbnail.currentSrc||thumbnail.src;if(button.dataset.fullSrc){const full=new Image();full.onload=()=>{if(token===viewerToken)image.src=full.src;};full.src=button.dataset.fullSrc;}}
+    viewablePhotos.forEach((button,index)=>button.addEventListener('click',()=>{showDialog($('#photo-viewer'));renderPhoto(index);}));
+    $('#viewer-prev').addEventListener('click',()=>renderPhoto(photoIndex-1));$('#viewer-next').addEventListener('click',()=>renderPhoto(photoIndex+1));
+    document.addEventListener('keydown',e=>{if(!$('#photo-viewer').open)return;if(e.key==='ArrowLeft'){e.preventDefault();renderPhoto(photoIndex-1);}if(e.key==='ArrowRight'){e.preventDefault();renderPhoto(photoIndex+1);}});
+    let swipeStart=0;const stage=$('.photo-viewer-stage');stage.addEventListener('touchstart',e=>{swipeStart=e.touches[0].clientX;},{passive:true});stage.addEventListener('touchend',e=>{const delta=e.changedTouches[0].clientX-swipeStart;if(Math.abs(delta)>45)renderPhoto(photoIndex+(delta<0?1:-1));},{passive:true});
+
+    function nextFrame(){return new Promise(resolve=>requestAnimationFrame(resolve));}
+    async function makePortableHTML(){
+      const clone=root.cloneNode(true);clone.classList.remove('menu-open');clone.classList.add('js');
+      const body=clone.querySelector('body');body.classList.remove('modal-open');clone.querySelectorAll('dialog').forEach(dialog=>dialog.removeAttribute('open'));clone.querySelectorAll('[data-reveal]').forEach(el=>el.classList.remove('revealed'));clone.querySelectorAll('.dragging').forEach(el=>el.classList.remove('dragging'));
+      clone.querySelectorAll('[data-interest-category]').forEach(tile=>tile.removeAttribute('hidden'));
+      clone.querySelectorAll('[data-filter]').forEach(button=>{const all=button.dataset.filter==='all';button.classList.toggle('active',all);button.setAttribute('aria-pressed',String(all));});
+      clone.querySelector('#interest-count').textContent='6 stories to explore';
+      const frame=clone.querySelector('.portrait-wrap');if(frame)frame.style.removeProperty('transform');
+      clone.querySelectorAll('img').forEach(img=>img.classList.remove('is-missing'));const name=clone.querySelector('.name-second');name.style.removeProperty('font-size');
+      clone.querySelector('#html-source').textContent='';clone.querySelector('#toast').classList.remove('show');clone.querySelector('#toast-message').textContent='';clone.querySelector('#export-feedback').textContent='';clone.querySelector('#photo-error').hidden=true;clone.querySelector('#photo-error').textContent='';clone.querySelector('#upload-preview-image').hidden=true;clone.querySelector('#upload-preview-image').removeAttribute('src');clone.querySelector('#upload-file-name').textContent='Choose your own profile photo';clone.querySelector('#save-photo').disabled=true;clone.querySelector('#photo-viewer-image').removeAttribute('src');clone.querySelector('#photo-viewer-image').classList.remove('ready');clone.querySelector('#photo-viewer-caption').textContent='A closer look';clone.querySelector('#photo-viewer-status').textContent='Loading photograph…';clone.querySelector('#photo-viewer-status').hidden=false;
+      if(navigator.onLine!==false){await Promise.all($$('img[data-portable-image]',clone).map(async img=>{const src=img.getAttribute('src');if(!src||src.startsWith('data:'))return;const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),2200);try{const response=await fetch(src,{signal:controller.signal,cache:'force-cache'});if(!response.ok)return;const blob=await response.blob();if(!blob.type.startsWith('image/')||blob.size>500000)return;const data=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.onerror=reject;reader.readAsDataURL(blob);});img.setAttribute('src',data);}catch(e){}finally{clearTimeout(timeout);}}));}
+      return '<!DOCTYPE html>\n'+clone.outerHTML;
+    }
+    function downloadFile(html){const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));const a=document.createElement('a');a.href=url;a.download='index.html';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),10000);toast('Your complete index.html is ready to download.');if($('#export-dialog').open)$('#export-feedback').textContent='Your complete index.html is ready to download.';}
+    async function copyText(text){if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(text);return true;}catch(e){}}const area=document.createElement('textarea');area.value=text;area.readOnly=true;area.style.cssText='position:fixed;left:-9999px;top:0;opacity:0';document.body.appendChild(area);area.focus();area.select();let copied=false;try{copied=document.execCommand('copy');}catch(e){}area.remove();return copied;}
+    async function copyPortfolio(){if(exporting)return;exporting=true;toast('Preparing your complete HTML…');try{const html=await makePortableHTML();if(await copyText(html))toast('Complete website HTML copied to your clipboard!');else{exportedHTML=html;$('#html-source').value=html;$('#export-feedback').textContent='The code is selected. Copy it, or download the file.';showDialog($('#export-dialog'));$('#html-source').focus();$('#html-source').select();}}catch(e){toast('Please try again, or use Download HTML.');}finally{exporting=false;}}
+    $$('[data-copy-html]').forEach(button=>button.addEventListener('click',copyPortfolio));
+    $$('[data-download-html]').forEach(button=>button.addEventListener('click',async()=>{if(exporting)return;exporting=true;toast('Preparing your complete HTML…');try{downloadFile(await makePortableHTML());}catch(e){toast('Could not prepare the file. Please try again.');}finally{exporting=false;}}));
+    $('#copy-source').addEventListener('click',async()=>{const code=$('#html-source');let copied=false;if(navigator.clipboard&&window.isSecureContext){try{await navigator.clipboard.writeText(code.value);copied=true;}catch(e){}}if(!copied){code.focus();code.select();try{copied=document.execCommand('copy');}catch(e){}}$('#export-feedback').textContent=copied?'Complete HTML copied to your clipboard!':'The code is selected. Press Ctrl+C, or use your device’s Copy option.';});
+    $('#download-source').addEventListener('click',()=>downloadFile($('#html-source').value||exportedHTML));
+    if(!reduced&&window.matchMedia('(pointer:fine)').matches){const art=$('#hero-art'),wrap=$('.portrait-wrap',art);art.addEventListener('pointermove',e=>{const r=art.getBoundingClientRect();const x=(e.clientX-r.left-r.width/2)/r.width*4,y=(e.clientY-r.top-r.height/2)/r.height*4;wrap.style.transform='translate('+x+'px,'+y+'px) rotate(2deg)';});art.addEventListener('pointerleave',()=>wrap.style.transform='rotate(2deg)');}
+  })();
+  </script>
+</body>
+</html>
